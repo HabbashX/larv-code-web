@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#2B1F9E" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2B1F9E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.95" r="0.8">
+      <stop offset="0" stop-color="#D92F86" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#D92F86" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#100E1A"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <!-- Larv Code launcher icon (exact copy of design/app-icon.svg, scaled) -->
+  <g transform="translate(53.8 168.8) scale(0.769)">
+    <path fill="#2B1F9E" d="M124,60 H256 A64,64 0 0 1 320,124 V256 A64,64 0 0 1 256,320 H124 A64,64 0 0 1 60,256 V124 A64,64 0 0 1 124,60 Z"/>
+    <clipPath id="frame">
+      <path d="M124,60 H256 A64,64 0 0 1 320,124 V256 A64,64 0 0 1 256,320 H124 A64,64 0 0 1 60,256 V124 A64,64 0 0 1 124,60 Z"/>
+    </clipPath>
+    <g clip-path="url(#frame)">
+      <circle fill="#D92F86" cx="335" cy="45" r="170"/>
+      <circle fill="#F26B2B" cx="335" cy="45" r="105"/>
+      <circle fill="#10A99A" cx="45" cy="335" r="150"/>
+      <circle fill="#0B7F8C" cx="45" cy="335" r="85"/>
+      <path fill="#FFFFFF" fill-opacity="0.078" d="M60,60 H190 L60,190 Z"/>
+    </g>
+    <path fill="none" stroke="#FFFFFF" stroke-opacity="0.251" stroke-width="1"
+          d="M124,60.5 H256 A63.5,63.5 0 0 1 319.5,124 V256 A63.5,63.5 0 0 1 256,319.5 H124 A63.5,63.5 0 0 1 60.5,256 V124 A63.5,63.5 0 0 1 124,60.5 Z"/>
+    <path fill="#100E1A" d="M126,96 H254 A30,30 0 0 1 284,126 V254 A30,30 0 0 1 254,284 H126 A30,30 0 0 1 96,254 V126 A30,30 0 0 1 126,96 Z"/>
+    <path fill="none" stroke="#FFFFFF" stroke-opacity="0.141" stroke-width="1"
+          d="M126,96.5 H254 A29.5,29.5 0 0 1 283.5,126 V254 A29.5,29.5 0 0 1 254,283.5 H126 A29.5,29.5 0 0 1 96.5,254 V126 A29.5,29.5 0 0 1 126,96.5 Z"/>
+    <path fill="#FFFFFF" d="M130 128 H166 V210 H226 V244 H130 Z"/>
+    <path fill="#FFB020" d="M241 234 H265 A3,3 0 0 1 268 237 V241 A3,3 0 0 1 265 244 H241 A3,3 0 0 1 238 241 V237 A3,3 0 0 1 241 234 Z"/>
+  </g>
+  <text x="340" y="270" font-family="system-ui, 'Segoe UI', sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="#F2F3F5">Larv Code</text>
+  <text x="342" y="340" font-family="system-ui, 'Segoe UI', sans-serif" font-size="38" font-weight="500" fill="#56A8F5">A real IDE for the phone you already own.</text>
+  <text x="342" y="420" font-family="system-ui, 'Segoe UI', sans-serif" font-size="28" fill="#9DA0A8">Real compilers · Terminal · SQL · API client · AI agent</text>
+  <text x="342" y="480" font-family="system-ui, 'Segoe UI', sans-serif" font-size="26" fill="#BCBEC4">Free · Android 7+ · arm64 · No account · No ads · No tracking</text>
+</svg>

@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('larv.theme') === 'light') {
+            document.documentElement.dataset.theme = 'light'
+          }
+        } catch (e) { /* storage blocked */ }
+      })()
+    </script>
+    <link rel="icon" type="image/svg+xml" href="../larv-icon.svg" />
+    <meta name="theme-color" content="#151816" />
+    <title>Privacy Policy â€” Larv Code</title>
+    <meta
+      name="description"
+      content="Larv Code privacy policy: no account, no tracking, no developer server. The developer collects nothing â€” your projects, keys and sessions stay on your phone."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Larv Code" />
+    <meta property="og:title" content="Privacy Policy â€” Larv Code" />
+    <meta
+      property="og:description"
+      content="No account, no tracking, no developer server â€” the developer collects nothing. Your code stays on your phone."
+    />
+    <meta property="og:image" content="../og-image.svg" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/entries/privacy.ts"></script>
+  </body>
+</html>

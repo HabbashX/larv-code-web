@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('larv.theme') === 'light') {
+            document.documentElement.dataset.theme = 'light'
+          }
+        } catch (e) { /* storage blocked */ }
+      })()
+    </script>
+    <link rel="icon" type="image/svg+xml" href="../larv-icon.svg" />
+    <meta name="theme-color" content="#151816" />
+    <title>Terms &amp; Conditions â€” Larv Code</title>
+    <meta
+      name="description"
+      content="Larv Code terms and conditions: a free IDE for Android built for the students of Gaza. What the app is, AI-generated code, your data, third-party software and no warranty."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Larv Code" />
+    <meta property="og:title" content="Terms &amp; Conditions â€” Larv Code" />
+    <meta
+      property="og:description"
+      content="The terms for Larv Code â€” a free, offline-first Android IDE built for the students of Gaza."
+    />
+    <meta property="og:image" content="../og-image.svg" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/entries/terms.ts"></script>
+  </body>
+</html>

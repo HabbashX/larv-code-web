@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      (function () {
+        try {
+          if (localStorage.getItem('larv.theme') === 'light') {
+            document.documentElement.dataset.theme = 'light'
+          }
+        } catch (e) { /* storage blocked */ }
+      })()
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./larv-icon.svg" />
+    <meta name="theme-color" content="#151816" />
+    <title>Larv Code â€” a real IDE for Android, built for the students of Gaza</title>
+    <meta
+      name="description"
+      content="Larv Code is a free, offline-first Android IDE for students who have a phone but no laptop: a real Monaco editor, real Linux toolchains (javac, python3, node, clang++), a VT100 terminal, SQL workbench, API client and an AI coding agent â€” no account, no ads, no tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Larv Code" />
+    <meta property="og:title" content="Larv Code â€” your development environment, reimagined for mobile" />
+    <meta
+      property="og:description"
+      content="Real compilers, a terminal, SQL, an API client and an AI agent â€” free, offline-first, no account. Built for the students of Gaza."
+    />
+    <meta property="og:image" content="./og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>
+      <div style="font-family: system-ui, sans-serif; color: #969d97; background: #151816; padding: 2rem">
+        <h1 style="color: #f4f5f0">Larv Code</h1>
+        <p>
+          A free, offline-first Android IDE for students who have a phone but no laptop.
+          This site needs JavaScript for the theme toggle; the app itself does not.
+          Contact: habbashx1@gmail.com آ· WhatsApp +972 56 716 2449
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/entries/main.ts"></script>
+  </body>
+</html>
