@@ -18,10 +18,9 @@ export const RELEASE = {
   versionCode: 2,
   sizeMb: '15.8',
   minAndroid: '7.0 (API 24)',
-  /** TODO(release): replace with the public download URL of the APK asset. */
-  apkUrl: 'APK_DOWNLOAD_URL',
+  apkUrl: 'https://github.com/HabbashX/larv-code-web/releases/download/v1.1/LarvCode-v1.1.apk',
   /** TODO(release): replace with the SHA-256 hash of the published build. */
-  apkSha256: 'APK_SHA256',
+  apkSha256: 'f723ca118569571467dc2226d8e65446762e6e726866a69ecc3b19d1bfb52007',
 }
 
 /** True once a real APK URL has been configured (guards placeholder links). */
