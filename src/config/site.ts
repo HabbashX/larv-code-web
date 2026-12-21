@@ -35,6 +35,9 @@ export const CONTACT = {
   email: 'habbashx1@gmail.com',
   github: 'https://github.com/HabbashX',
   paypalWallet: '0567162449',
+  whatsappGroup: 'https://chat.whatsapp.com/KOazhxNp5Tk8rXPVH0iwpp',
+  instagramHandle: 'larv.ide',
+  instagram: 'https://www.instagram.com/larv.ide/',
 }
 
 /**

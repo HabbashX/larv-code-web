@@ -42,6 +42,10 @@ https://github.com/HabbashX
 قصة التطبيق:
 بُني لارف كود بمهمة واحدة: أن يستطيع طلاب غزة تعلّم البرمجة وإنجاز برمجيات حقيقية بهاتف فقط — دون حاسوب ودون مختبر. هو ليس بديلًا كاملًا عن محطة العمل (لا Swing/AWT/JavaFX ولا مصحّح أخطاء debugging ولا Maven متعدد الوحدات)، لكنه بيئة حقيقية قابلة للتحقق: المترجمات حقيقية، والطرفية حقيقية، والملفات تُكتب كتابة آمنة ضد الانهيار، والجلسات تُستعاد بعد إغلاق التطبيق قسرًا.
 
+مجتمع لارف كود:
+• مجموعة واتساب: https://chat.whatsapp.com/KOazhxNp5Tk8rXPVH0iwpp
+• إنستغرام: https://www.instagram.com/larv.ide/  (@larv.ide)
+
 المطوّر: عبد الله الهبّاش (Habbash) — جامعة فلسطين.
 للتواصل: واتساب أو اتصال على ‎+972 56 716 2449
 البريد الإلكتروني: habbashx1@gmail.com
@@ -53,5 +57,7 @@ https://github.com/HabbashX
 ملف التحديث: https://habbashx.github.io/larv-code-web/update.json
 GitHub الموقع: https://github.com/HabbashX/larv-code-web
 GitHub المطوّر: https://github.com/HabbashX
+مجموعة واتساب: https://chat.whatsapp.com/KOazhxNp5Tk8rXPVH0iwpp
+إنستغرام: https://www.instagram.com/larv.ide/
 
 لارف كود — لا حاسوب. لا مختبر. لا حدود.

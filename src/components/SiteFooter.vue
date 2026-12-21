@@ -56,6 +56,14 @@ defineProps<{ root: string }>()
             <Icon name="github" :size="14" />
             <span>github.com/HabbashX</span>
           </a>
+          <a :href="CONTACT.whatsappGroup" target="_blank" rel="noopener noreferrer">
+            <Icon name="users" :size="14" />
+            <span>WhatsApp community group</span>
+          </a>
+          <a :href="CONTACT.instagram" target="_blank" rel="noopener noreferrer">
+            <Icon name="instagram" :size="14" />
+            <span>Instagram · {{ CONTACT.instagramHandle }}</span>
+          </a>
           <span class="ftr__author">{{ CONTACT.author }}</span>
         </div>
       </div>

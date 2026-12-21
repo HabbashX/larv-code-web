@@ -97,6 +97,21 @@ onBeforeUnmount(() => {
             </div>
           </div>
 
+          <div class="dl__block">
+            <h3 class="micro">Community</h3>
+            <p class="dl__donate">Get help, share what you build, and follow releases.</p>
+            <div class="dl__links">
+              <a :href="CONTACT.whatsappGroup" target="_blank" rel="noopener noreferrer">
+                <Icon name="users" :size="14" />
+                WhatsApp group
+              </a>
+              <a :href="CONTACT.instagram" target="_blank" rel="noopener noreferrer">
+                <Icon name="instagram" :size="14" />
+                Instagram · {{ CONTACT.instagramHandle }}
+              </a>
+            </div>
+          </div>
+
           <p class="dl__note mono">
             <Icon name="info" :size="13" />
             {{ FINAL.note }}

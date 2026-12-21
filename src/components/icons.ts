@@ -46,6 +46,8 @@ export type IconName =
   | 'sun'
   | 'moon'
   | 'info'
+  | 'users'
+  | 'instagram'
 
 export interface IconEl {
   tag: string
@@ -275,5 +277,22 @@ export const ICONS: Record<IconName, IconEl[]> = {
     { tag: 'circle', attrs: { cx: 12, cy: 12, r: 10 } },
     { tag: 'line', attrs: { x1: 12, y1: 11, x2: 12, y2: 16 } },
     { tag: 'line', attrs: { x1: 12, y1: 8, x2: 12.01, y2: 8 } },
+  ],
+  users: [
+    {
+      tag: 'path',
+      attrs: { d: 'M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2' },
+    },
+    { tag: 'circle', attrs: { cx: 9.5, cy: 7, r: 4 } },
+    {
+      tag: 'path',
+      attrs: { d: 'M22 21v-2a4 4 0 0 0-3-3.87' },
+    },
+    { tag: 'path', attrs: { d: 'M16 3.13a4 4 0 0 1 0 7.75' } },
+  ],
+  instagram: [
+    { tag: 'rect', attrs: { x: 2, y: 2, width: 20, height: 20, rx: 5 } },
+    { tag: 'circle', attrs: { cx: 12, cy: 12, r: 4 } },
+    { tag: 'line', attrs: { x1: 17.5, y1: 6.5, x2: 17.51, y2: 6.5 } },
   ],
 }
