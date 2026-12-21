@@ -20,7 +20,7 @@ export const NAV: NavItem[] = [
 /* ------------------------------------------------------------------ hero */
 
 export const HERO = {
-  kicker: 'Larv Code — Android IDE — v1.1',
+  kicker: 'Larv Code — Android IDE — v1.1.1',
   line1: 'A real IDE',
   line2: 'for the phone',
   line3: 'you already own.',
@@ -29,7 +29,7 @@ export const HERO = {
   ctaSecondary: 'See what it does',
   sheetTitle: 'Build sheet',
   sheet: [
-    { k: 'Version', v: '1.1 (build 2)' },
+    { k: 'Version', v: '1.1.1 (build 3)' },
     { k: 'Package', v: 'com.larv.ide' },
     { k: 'APK size', v: '≈15.8 MB' },
     { k: 'Min Android', v: '7.0 · API 24' },
@@ -148,6 +148,7 @@ export const TOOLS = {
         'Browse **SQLite**, **PostgreSQL** and **Microsoft SQL Server**.',
         'Query editor, result table and templates; connections saved per project.',
         'Real `sqlite3` / `psql` consoles; PostgreSQL passwords stay in pgpass.',
+        'SQL Server TLS certificate validation is on by default — self-signed certificates are opt-in per connection.',
       ],
     },
     {
@@ -324,7 +325,7 @@ export const FAQ = {
     },
     {
       q: 'Is my code uploaded anywhere?',
-      a: 'No. Projects, sessions, API keys and settings are stored only in the app’s private storage. Data leaves only when you choose: messages go directly to the AI provider you configured, MCP servers you added are called, and API Client requests go to the URLs you type. There is no telemetry and no developer server. See the `Privacy Policy` for details.',
+      a: 'No. Projects, sessions, API keys and settings are stored only in the app’s private storage, and credentials are encrypted with Android Keystore. Data leaves only when you choose: messages go directly to the AI provider you configured, MCP servers you added are called, and API Client requests go to the URLs you type. There is no telemetry and no developer server. See the `Privacy Policy` for details.',
     },
     {
       q: 'What can’t Larv Code do?',
@@ -348,7 +349,7 @@ export const FINAL = {
   sub: 'Larv Code was built with one mission: students in Gaza should be able to learn and ship real software with nothing but a phone. Free, direct from the developer — no store, no account.',
   cta: 'Download APK — free',
   meta: [
-    { label: 'Version', value: '1.1 (versionCode 2)' },
+    { label: 'Version', value: '1.1.1 (versionCode 3)' },
     { label: 'Size', value: '≈15.8 MB' },
     { label: 'Min Android', value: '7.0 (API 24)' },
     { label: 'Architecture', value: 'arm64 required to run code; other phones get editor-only mode' },

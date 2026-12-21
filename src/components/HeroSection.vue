@@ -50,7 +50,7 @@ const apkAttrs = computed(() => (hasApkUrl() ? { download: '' } : {}))
           <BrandLogo :size="46" />
           <div>
             <span class="micro">{{ HERO.sheetTitle }}</span>
-            <strong>Larv Code 1.1</strong>
+            <strong>Larv Code {{ RELEASE.version }}</strong>
           </div>
           <span class="sheet__status">
             <span class="dot dot--lime" aria-hidden="true"></span>
