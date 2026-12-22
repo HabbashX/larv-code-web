@@ -3,38 +3,40 @@ import { computed } from 'vue'
 
 import Icon from '@/components/Icon.vue'
 import RichText from '@/components/RichText.vue'
-import { LEGAL_DOCS } from '@/content/legal'
+import { LEGAL } from '@/content/legal'
+import { content, lang } from '@/i18n'
 
 const props = defineProps<{ doc: 'privacy' | 'terms' }>()
 
-const docData = computed(() => LEGAL_DOCS[props.doc])
+const c = content
+const docData = computed(() => LEGAL[lang.value][props.doc])
 </script>
 
 <template>
   <div class="legal">
     <div class="wrap">
       <header class="legal__head">
-        <nav class="crumbs mono" aria-label="Breadcrumb">
+        <nav class="crumbs mono" :aria-label="c.ui.breadcrumb">
           <a href="../">Larv Code</a>
           <span aria-hidden="true">/</span>
           <span>{{ docData.title }}</span>
         </nav>
-        <h1 class="display legal__title">{{ docData.title }}</h1>
+        <h1 class="legal__title">{{ docData.title }}</h1>
         <div class="legal__meta">
           <span class="pill">
-            <Icon name="clock" :size="12" />
-            Last updated <strong>{{ docData.lastUpdated }}</strong>
+            <Icon name="clock" :size="13" />
+            {{ c.ui.lastUpdated }} <strong>{{ docData.lastUpdated }}</strong>
           </span>
           <span class="pill">
-            <Icon name="smartphone" :size="12" />
-            Also inside the app: About → App
+            <Icon name="smartphone" :size="13" />
+            {{ c.ui.alsoInApp }}
           </span>
         </div>
       </header>
 
       <div class="legal__layout">
-        <nav class="legal__toc" aria-label="On this page">
-          <h4 class="micro">On this page</h4>
+        <nav class="legal__toc" :aria-label="c.ui.tocLabel">
+          <h4 class="micro">{{ c.ui.onThisPage }}</h4>
           <a v-for="s in docData.sections" :key="s.id" :href="`#${s.id}`">{{ s.title }}</a>
         </nav>
 
@@ -66,8 +68,10 @@ const docData = computed(() => LEGAL_DOCS[props.doc])
           <p class="legal__note">{{ docData.note }}</p>
 
           <p class="legal__also">
-            Read also:
-            <a v-if="props.doc === 'privacy'" href="../terms/">Terms &amp; Conditions</a>
+            {{ c.ui.readAlso }}
+            <a v-if="props.doc === 'privacy' && lang === 'ar'" href="../terms/">الشروط والأحكام</a>
+            <a v-else-if="props.doc === 'privacy'" href="../terms/">Terms &amp; Conditions</a>
+            <a v-else-if="lang === 'ar'" href="../privacy/">سياسة الخصوصية</a>
             <a v-else href="../privacy/">Privacy Policy</a>
           </p>
         </article>

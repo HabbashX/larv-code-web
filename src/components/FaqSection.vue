@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-import { FAQ } from '@/content/site'
+import { content } from '@/i18n'
 
 import Icon from './Icon.vue'
 import RichText from './RichText.vue'
+import SectionHead from './SectionHead.vue'
 
+const c = content
 const open = ref<number | null>(0)
 
 function toggle(i: number): void {
@@ -14,20 +16,12 @@ function toggle(i: number): void {
 </script>
 
 <template>
-  <section class="sec faq" id="faq">
+  <section class="sec" id="faq">
     <div class="wrap">
-      <header class="sec__head sec__head--tight">
-        <p class="sec__label mono">
-          <span>{{ FAQ.num }}</span>
-          {{ FAQ.label }}
-        </p>
-        <div class="sec__intro">
-          <h2 class="h2">{{ FAQ.title }}</h2>
-        </div>
-      </header>
+      <SectionHead :num="c.faq.num" :label="c.faq.label" :title="c.faq.title" />
 
       <div class="faq__list">
-        <div v-for="(item, i) in FAQ.items" :key="i" class="faq__item" :class="{ 'is-open': open === i }">
+        <div v-for="(item, i) in c.faq.items" :key="i" class="faq__item" :class="{ 'is-open': open === i }">
           <h3>
             <button
               type="button"
@@ -40,7 +34,7 @@ function toggle(i: number): void {
               <span class="faq__idx mono">{{ String(i + 1).padStart(2, '0') }}</span>
               <span class="faq__label">{{ item.q }}</span>
               <span class="faq__icon" aria-hidden="true">
-                <Icon name="chevron-down" :size="17" />
+                <Icon name="chevron-down" :size="18" />
               </span>
             </button>
           </h3>

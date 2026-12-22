@@ -1,31 +1,32 @@
 ﻿<!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
-      // Apply the saved theme before first paint to avoid a flash.
+      // Apply the saved language before first paint to avoid a flash.
       (function () {
         try {
-          if (localStorage.getItem('larv.theme') === 'light') {
-            document.documentElement.dataset.theme = 'light'
-          }
+          var l = localStorage.getItem('larv.lang') === 'en' ? 'en' : 'ar'
+          document.documentElement.lang = l
+          document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'
         } catch (e) { /* storage blocked */ }
       })()
     </script>
     <link rel="icon" type="image/svg+xml" href="./larv-icon.svg" />
-    <meta name="theme-color" content="#151816" />
-    <title>Larv Code — a real IDE for Android, built for the students of Gaza</title>
+    <meta name="theme-color" content="#0E0D14" />
+    <title>Larv Code — بيئة تطوير حقيقية للأندرويد، لطلاب غزة</title>
     <meta
       name="description"
-      content="Larv Code is a free, offline-first Android IDE for students who have a phone but no laptop: a real Monaco editor, real Linux toolchains (javac, python3, node, clang++), a VT100 terminal, SQL workbench, API client and an AI coding agent — no account, no ads, no tracking."
+      content="Larv Code بيئة تطوير أندرويد مجانية تعمل دون اتصال بعد الإعداد الأول، لطلاب يملكون هاتفاً ولا يملكون حاسوباً: محرر Monaco حقيقي، وسلاسل أدوات لينكس (javac، python3، node، clang++)، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — بلا حساب ولا إعلانات ولا تتبّع."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Larv Code" />
-    <meta property="og:title" content="Larv Code — your development environment, reimagined for mobile" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:title" content="Larv Code — بيئة تطوير حقيقية للأندرويد، لطلاب غزة" />
     <meta
       property="og:description"
-      content="Real compilers, a terminal, SQL, an API client and an AI agent — free, offline-first, no account. Built for the students of Gaza."
+      content="محرر حقيقي، وطرفية، وSQL، وعميل API، ووكيل ذكاء اصطناعي — مجاني، يعمل دون اتصال بعد الإعداد، وبلا حساب. لطلاب غزة."
     />
     <meta property="og:image" content="./og-image.svg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -33,12 +34,15 @@
   <body>
     <div id="app"></div>
     <noscript>
-      <div style="font-family: system-ui, sans-serif; color: #969d97; background: #151816; padding: 2rem">
-        <h1 style="color: #f4f5f0">Larv Code</h1>
+      <div dir="rtl" style="font-family: system-ui, sans-serif; color: #B9B7C4; background: #0E0D14; padding: 2rem; line-height: 1.8">
+        <h1 style="color: #FFFFFF">Larv Code</h1>
         <p>
+          بيئة تطوير أندرويد مجانية تعمل دون اتصال بعد الإعداد الأول، لطلاب يملكون هاتفاً ولا يملكون حاسوباً.
+          هذا الموقع يحتاج JavaScript لتبديل اللغة؛ أما التطبيق نفسه فلا.
+          التواصل: habbashx1@gmail.com · واتساب ‎+972 56 716 2449
+        </p>
+        <p dir="ltr" style="margin-top: 1rem">
           A free, offline-first Android IDE for students who have a phone but no laptop.
-          This site needs JavaScript for the theme toggle; the app itself does not.
-          Contact: habbashx1@gmail.com · WhatsApp +972 56 716 2449
         </p>
       </div>
     </noscript>

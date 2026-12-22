@@ -9,7 +9,7 @@
       <stop offset="1" stop-color="#D92F86" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1200" height="630" fill="#100E1A"/>
+  <rect width="1200" height="630" fill="#0E0D14"/>
   <rect width="1200" height="630" fill="url(#glow1)"/>
   <rect width="1200" height="630" fill="url(#glow2)"/>
   <!-- Larv Code launcher icon (exact copy of design/app-icon.svg, scaled) -->

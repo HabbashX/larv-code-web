@@ -1,6 +1,6 @@
 {
   "name": "larv-code-web",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "description": "Larv Code — website: a real IDE for Android, built for the students of Gaza",
@@ -11,7 +11,7 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "vue": "^3.5.13"
   },

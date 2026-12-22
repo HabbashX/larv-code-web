@@ -3,7 +3,7 @@ import { ref } from 'vue'
 
 import Icon from './Icon.vue'
 
-const props = defineProps<{ value: string; label?: string }>()
+const props = defineProps<{ value: string; label?: string; copiedLabel?: string }>()
 
 const copied = ref(false)
 let timer: ReturnType<typeof setTimeout> | undefined
@@ -36,6 +36,6 @@ async function copy(): Promise<void> {
 <template>
   <button type="button" class="copy" :class="{ 'is-copied': copied }" aria-live="polite" @click="copy">
     <Icon :name="copied ? 'check' : 'copy'" :size="13" />
-    {{ copied ? 'Copied' : label || 'Copy' }}
+    {{ copied ? copiedLabel || 'Copied' : label || 'Copy' }}
   </button>
 </template>
