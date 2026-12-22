@@ -12,19 +12,6 @@ export interface NavItem {
   href: string
 }
 
-export interface Feature {
-  icon: string
-  title: string
-  body: string
-}
-
-export interface Surface {
-  num: string
-  name: string
-  meta: string
-  desc: string
-}
-
 export interface Pair {
   k: string
   v: string
@@ -49,9 +36,6 @@ export interface SiteContent {
   meta: { title: string; description: string }
   ui: {
     skip: string
-    menu: string
-    language: string
-    langShort: string
     download: string
     downloadShort: string
     breadcrumb: string
@@ -66,42 +50,32 @@ export interface SiteContent {
     copy: string
     copied: string
     menuLabel: string
+    closeMenuLabel: string
     mainNav: string
     tocLabel: string
-    apkLink: string
   }
   nav: NavItem[]
   hero: {
-    kicker: string
-    logoAlt: string
     title: string
     sub: string
     ctaPrimary: string
     ctaSecondary: string
-    note: string
-    buildLine: string
+    facts: Pair[]
     terminalTitle: string
     terminal: TerminalLine[]
-    stripLabel: string
   }
   features: {
-    num: string
-    label: string
     title: string
     sub: string
-    cards: Feature[]
+    items: { title: string; body: string }[]
   }
   showcase: {
-    num: string
-    label: string
     title: string
     sub: string
-    items: Surface[]
+    items: { name: string; meta: string; desc: string }[]
     note: string
   }
   built: {
-    num: string
-    label: string
     title: string
     sub: string
     toolchain: {
@@ -119,12 +93,13 @@ export interface SiteContent {
     tools: {
       title: string
       lead: string
-      items: { icon: string; name: string; points: string[] }[]
+      items: { name: string; points: string[] }[]
     }
     agent: {
       title: string
       lead: string
       points: string[]
+      providersLabel: string
       providers: string[]
       providerNote: string
     }
@@ -132,22 +107,11 @@ export interface SiteContent {
       title: string
       lead: string
       points: string[]
+      toolsLabel: string
       tools: string[]
     }
   }
-  performance: {
-    num: string
-    label: string
-    title: string
-    sub: string
-    claim: string
-    claimSub: string
-    principles: Detail[]
-    specs: Pair[]
-  }
   languages: {
-    num: string
-    label: string
     title: string
     sub: string
     tiles: { icon: string; name: string }[]
@@ -156,29 +120,21 @@ export interface SiteContent {
     buildTools: string
     note: string
   }
+  performance: {
+    title: string
+    sub: string
+    principles: Detail[]
+    specs: Pair[]
+  }
   experience: {
-    num: string
-    label: string
     title: string
     items: Detail[]
   }
   faq: {
-    num: string
-    label: string
     title: string
     items: { q: string; a: string }[]
   }
   install: {
-    num: string
-    label: string
-    title: string
-    sub: string
-    rows: Pair[]
-    note: string
-  }
-  download: {
-    num: string
-    label: string
     title: string
     sub: string
     cta: string
@@ -186,11 +142,13 @@ export interface SiteContent {
     meta: { label: string; value: string }[]
     stepsTitle: string
     steps: DownloadStep[]
+    requirementsTitle: string
+    rows: Pair[]
+    shaTitle: string
+    shaPending: string
     donateTitle: string
     donateText: string
     walletLabel: string
-    shaTitle: string
-    shaPending: string
     note: string
     pendingToast: string
   }
@@ -204,7 +162,6 @@ export interface SiteContent {
     terms: string
     copyright: string
     noTrack: string
-    manifesto: string
     university: string
   }
   legal: {
@@ -245,15 +202,12 @@ const TERMINAL: TerminalLine[] = [
 
 const AR: SiteContent = {
   meta: {
-    title: 'Larv Code — بيئة تطوير حقيقية للأندرويد، لطلاب غزة',
+    title: 'Larv Code — بيئة تطوير أندرويد مجانية لطلاب غزة',
     description:
-      'Larv Code بيئة تطوير أندرويد مجانية تعمل دون اتصال بعد الإعداد الأول، لطلاب يملكون هاتفاً ولا يملكون حاسوباً: محرر Monaco حقيقي، وسلاسل أدوات لينكس (javac، python3، node، clang++)، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — بلا حساب ولا إعلانات ولا تتبّع.',
+      'Larv Code بيئة تطوير أندرويد مجانية تعمل دون اتصال بعد الإعداد الأول، لطلاب يملكون هاتفاً ولا يملكون حاسوباً: محرر Monaco، وسلاسل أدوات لينكس (javac، python3، node، clang++)، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — بلا حساب ولا إعلانات ولا تتبّع.',
   },
   ui: {
     skip: 'تجاوز إلى المحتوى',
-    menu: 'القائمة',
-    language: 'اللغة',
-    langShort: 'English',
     download: 'تحميل APK',
     downloadShort: 'تحميل',
     breadcrumb: 'مسار الصفحة',
@@ -268,106 +222,93 @@ const AR: SiteContent = {
     copy: 'نسخ',
     copied: 'تم النسخ',
     menuLabel: 'فتح القائمة',
+    closeMenuLabel: 'إغلاق القائمة',
     mainNav: 'التنقل الرئيسي',
     tocLabel: 'فهرس الصفحة',
-    apkLink: 'تحميل',
   },
   nav: [
     { label: 'المزايا', href: '#features' },
     { label: 'الواجهات', href: '#showcase' },
+    { label: 'البنية', href: '#built' },
     { label: 'اللغات', href: '#languages' },
     { label: 'الأسئلة', href: '#faq' },
     { label: 'التثبيت', href: '#install' },
   ],
   hero: {
-    kicker: 'Larv Code — بيئة تطوير أندرويد — الإصدار 1.1.1',
-    logoAlt: 'شعار Larv Code',
-    title: 'بيئة تطوير على هاتفك الأندرويد',
-    sub: 'لطلاب غزة الذين يملكون هاتفاً ولا يملكون حاسوباً. محرر Monaco حقيقي، وسلاسل أدوات لينكس عبر Termux وproot، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — على الهاتف نفسه.',
-    ctaPrimary: 'حمّل الإصدار 1.1.1',
-    ctaSecondary: 'تعرّف على المزايا',
-    note: 'مجاني · بلا حساب · بلا تتبّع',
-    buildLine: '‎15.8 MB · Android 7.0+ · arm64',
+    title: 'اكتب الكود وصرّفه وشغّله على هاتفك',
+    sub: 'Larv Code بيئة تطوير أندرويد مجانية لطلاب غزة الذين يملكون هاتفاً ولا يملكون حاسوباً: محرر Monaco، وسلاسل أدوات لينكس عبر Termux وproot، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — في تطبيق واحد.',
+    ctaPrimary: 'تحميل APK — الإصدار 1.1.1',
+    ctaSecondary: 'استعرض المزايا',
+    facts: [
+      { k: 'الإصدار', v: '1.1.1' },
+      { k: 'الحجم', v: '‎15.8 MB تقريباً' },
+      { k: 'أندرويد', v: '7.0 فأحدث' },
+      { k: 'المعمارية', v: 'arm64 لتشغيل الكود' },
+      { k: 'السعر', v: 'مجاني، بلا حساب' },
+    ],
     terminalTitle: 'Terminal',
     terminal: TERMINAL,
-    stripLabel: '21 لغة · تُثبَّت عند الطلب',
   },
   features: {
-    num: '01',
-    label: 'المزايا',
-    title: 'كل ما تحتاجه للبرمجة، داخل هاتف واحد.',
-    sub: 'محرر وطرفية وقواعد بيانات وعميل API ووكيل ذكاء اصطناعي — أدوات حقيقية لا مجرد واجهات.',
-    cards: [
+    title: 'ما يتضمّنه التطبيق',
+    sub: 'محرر وطرفية وقواعد بيانات وعميل API ووكيل برمجة — أدوات تعمل داخل التطبيق، وتعمل دون اتصال بعد الإعداد الأول.',
+    items: [
       {
-        icon: 'code',
         title: 'المحرر',
         body: '`Monaco 0.45`، محرك `VS Code` نفسه، مع إكمال بعد النقطة واستيراد تلقائي واستعادة الملفات غير المحفوظة.',
       },
       {
-        icon: 'terminal',
         title: 'الطرفية',
         body: '`VT100` عبر `PTY` فعلية، بشريط مفاتيح إضافي وملء الشاشة ودعم لوحة المفاتيح الخارجية.',
       },
       {
-        icon: 'database',
         title: 'قواعد البيانات',
         body: '`SQLite` و`PostgreSQL` و`SQL Server`، مع جداول نتائج وحفظ الاتصالات لكل مشروع.',
       },
       {
-        icon: 'zap',
         title: 'عميل API',
         body: '`GET` و`POST` و`PUT` و`PATCH` و`DELETE` وغيرها، مع اختبار خادم يعمل على الهاتف نفسه.',
       },
       {
-        icon: 'package',
         title: 'أدوات البناء',
         body: '`Gradle` و`Maven` و`CMake` و`Make` و`Cargo` و`Composer` و`npm` و`pip` و`uv` — من كتالوج الحزم.',
       },
       {
-        icon: 'wifi-off',
-        title: 'دون إنترنت',
-        body: 'بعد الإعداد الأول (تنزيل بيئة لينكس مرة واحدة)، التحرير وتشغيل الأكواد لا يحتاجان اتصالاً.',
+        title: 'العمل دون إنترنت',
+        body: 'بعد الإعداد الأول (تنزيل بيئة لينكس مرة واحدة)، لا يحتاج التحرير وتشغيل الأكواد إلى اتصال.',
       },
     ],
   },
   showcase: {
-    num: '02',
-    label: 'الواجهات',
-    title: 'ستّ واجهات. نافذة واحدة.',
-    sub: 'المحرر وخط التشغيل والطرفية ومساحة SQL والوكيل وعميل API داخل نشاط أندرويد واحد — بلا تبويبات ضائعة وبلا تنقّل بين تطبيقات.',
+    title: 'الواجهات الست',
+    sub: 'المحرر والتشغيل والطرفية ومساحة SQL والوكيل وعميل API داخل نشاط أندرويد واحد.',
     items: [
       {
-        num: 'S-01',
         name: 'المحرر',
         meta: 'Monaco 0.45',
         desc: 'محرك VS Code نفسه، مضبوط للمس: إكمال الأعضاء بعد `.`، واستيراد تلقائي من المكتبة القياسية وفهرس المشروع، وخمس سُمات، وشريط رموز لـ `{}` والمسافات البادئة والمعاملات.',
       },
       {
-        num: 'S-02',
         name: 'التشغيل والمشكلات',
-        meta: 'مخرجات مُصرِّف حقيقية',
-        desc: 'مخرجات `javac` و`python3` و`node` و`clang++` الحقيقية، محلَّلة إلى قائمة مشكلات. اضغط على خطأ لينتقل المؤشر إلى السطر الذي سبّبه.',
+        meta: 'مخرجات المُصرِّف',
+        desc: 'مخرجات `javac` و`python3` و`node` و`clang++` محلَّلة إلى قائمة مشكلات. اضغط على خطأ لينتقل المؤشر إلى السطر الذي سبّبه.',
       },
       {
-        num: 'S-03',
         name: 'الطرفية',
-        meta: 'VT100 عبر PTY حقيقية',
-        desc: 'صدفة فعلية، لا عارض سجلات: موجه وأصداء وتحرير أسطر وتحكّم في المهام، مع شريط مفاتيح إضافي للهواتف وتمرير بملء الشاشة.',
+        meta: 'VT100 عبر PTY',
+        desc: 'صدفة كاملة: موجه وأصداء وتحرير أسطر وتحكّم في المهام، مع شريط مفاتيح إضافي للهواتف وتمرير بملء الشاشة.',
       },
       {
-        num: 'S-04',
         name: 'مساحة عمل SQL',
         meta: 'SQLite · PostgreSQL · MSSQL',
         desc: 'شغّل ملفات `.sql`، وتصفّح المخططات واقرأ جداول النتائج. سائق `mssql-jdbc` من مايكروسوفت مضمّن في التطبيق، وكلمات المرور في `pgpass` داخل المشروع.',
       },
       {
-        num: 'S-05',
         name: 'وكيل Larv',
         meta: 'وضعا Plan وBuild',
         desc: 'وكيل برمجي يقرأ مشروعك ويعدّله ويشغّل الأوامر، ويُبقي الخطة مرئية، ويبثّ ردّه مباشرة، ويتذكّر كل مشروع بين الجلسات.',
       },
       {
-        num: 'S-06',
         name: 'عميل API',
         meta: 'صديق لـ localhost',
         desc: '`GET` و`POST` و`PUT` و`PATCH` و`DELETE` و`HEAD` و`OPTIONS` مع ترويسات وجسم مخصّصين. اختبر خادم الويب الذي يعمل على الهاتف نفسه، ثم احفظ الطلب.',
@@ -376,27 +317,25 @@ const AR: SiteContent = {
     note: 'أوصاف الواجهة تعكس التطبيق المنشور. تُضاف لقطات الشاشة فقط عند التقاطها على جهاز حقيقي.',
   },
   built: {
-    num: '03',
-    label: 'مبني للمطوّرين',
-    title: 'ليست مفسّراً لعبة. إنها آلة حقيقية.',
-    sub: 'حتى الآن كان الهاتف يحرّر الكود فقط. Larv Code يصرّفه ويشغّله على سلسلة أدوات لينكس حقيقية — نفس الأدوات التي تستخدمها على حاسوب محمول.',
+    title: 'كيف يُصرَّف الكود ويُشغَّل',
+    sub: 'لا تُضمَّن أي بيئة تشغيل لغة داخل الـ APK. كل لغة تعمل على سلسلة أدوات لينكس تُثبَّت داخل بادئة مدمجة (Termux bootstrap وproot).',
     toolchain: {
-      title: 'سلاسل أدوات حقيقية. صفر بيئات تشغيل مضمّنة.',
-      lead: 'قاعدة واحدة تحكم المشروع: لا تُضمَّن أي بيئة تشغيل لغة داخل الـ APK أبداً. كل لغة تعمل على سلسلة أدوات حقيقية تُثبَّت داخل بادئة لينكس مدمجة.',
+      title: 'سلاسل أدوات لينكس، بلا بيئات تشغيل مضمّنة',
+      lead: 'قاعدة واحدة تحكم المشروع: لا تُضمَّن أي بيئة تشغيل لغة داخل الـ APK. كل لغة تعمل على سلسلة أدوات تُثبَّت داخل بادئة لينكس مدمجة.',
       flow: [
         { k: 'ملف الـ APK', v: '‎15.8 MB تقريباً. المحرر والواجهة والتنسيق فقط — بلا مُصرِّفات أو مفسّرات.' },
         { k: 'بادئة لينكس', v: 'تنزيل لمرة واحدة يثبّت Termux bootstrap وproot في مساحة التطبيق.' },
         { k: 'سلسلة الأدوات', v: 'javac · python3 · node · clang++ · sqlite3 · psql — تُثبَّت من الكتالوج.' },
       ],
       points: [
-        'Java تُصرَّف بـ `javac` وتعمل على **JRE حقيقية** (OpenJDK 17/21)؛ وتُتابَع البناءات التزايدية عبر `.larv-stamp`.',
+        'Java تُصرَّف بـ `javac` وتعمل على **OpenJDK 17/21**؛ وتُتابَع البناءات التزايدية عبر `.larv-stamp`.',
         'الإدخال التفاعلي `stdin` يبقى مفتوحاً في كل اللغات — `Scanner` و`input()` و`readline` تعمل كما على الحاسوب.',
-        'مدرك لنقطة الدخول: زر التشغيل يُفعَّل فقط للملفات التي فيها `main` حقيقي. بناء المشاريع ينشئ `build.gradle` و`pom.xml` و`CMakeLists.txt` و`Makefile` و`package.json` و`Cargo.toml` و`go.mod`.',
+        'مدرك لنقطة الدخول: زر التشغيل يُفعَّل فقط للملفات التي فيها `main`. بناء المشاريع ينشئ `build.gradle` و`pom.xml` و`CMakeLists.txt` و`Makefile` و`package.json` و`Cargo.toml` و`go.mod`.',
       ],
       note: 'بعد الإعداد الأول، لا يحتاج التحرير والتشغيل إلى شبكة إطلاقاً.',
     },
     editor: {
-      title: 'محرك VS Code، مضبوط لهاتف.',
+      title: 'محرر Monaco',
       lead: 'Monaco 0.45 — المحرر نفسه الذي يشغّل VS Code — مع إكمال وتنقّل يحترمان شاشة اللمس.',
       specs: [
         { k: 'الإكمال', v: 'إكمال الأعضاء بعد `.`: `StringBuilder sb.` يعرض `append` و`reverse`. الأنواع الأولية عبر التغليف، والرموز من المكتبة والمشروع مفهرسة.' },
@@ -408,30 +347,27 @@ const AR: SiteContent = {
       ],
     },
     tools: {
-      title: 'أدواتك اليومية موجودة بالفعل.',
-      lead: 'طرفية ومساحة قاعدة بيانات وعميل HTTP — كل واحدة واجهة كاملة، لا فكرة لاحقة.',
+      title: 'الطرفية ومساحة SQL وعميل API',
+      lead: 'ثلاث واجهات كاملة مدمجة في التطبيق: طرفية، ومساحة عمل قاعدة بيانات، وعميل HTTP.',
       items: [
         {
-          icon: 'tool_terminal',
           name: 'الطرفية',
           points: [
-            'VT100 عبر PTY حقيقية بموجه وأصداء وتحرير أسطر وتحكّم في المهام.',
+            'VT100 عبر PTY فعلية بموجه وأصداء وتحرير أسطر وتحكّم في المهام.',
             'مفاتيح إضافية لـ Esc وTab والأسهم؛ ووضع ملء الشاشة مع PgUp/PgDn.',
             'وضع لوحة المفاتيح الخارجية يفعّل الاختصارات تلقائياً ويعرض الحالة.',
           ],
         },
         {
-          icon: 'database',
           name: 'مساحة عمل SQL',
           points: [
             'تصفّح **SQLite** و**PostgreSQL** و**Microsoft SQL Server**.',
             'محرر استعلامات وجدول نتائج وقوالب؛ والاتصالات محفوظة لكل مشروع.',
-            'وحدات `sqlite3` / `psql` حقيقية؛ وكلمات مرور PostgreSQL تبقى في pgpass.',
+            'وحدات `sqlite3` / `psql` فعلية؛ وكلمات مرور PostgreSQL تبقى في pgpass.',
             'التحقق من شهادة TLS لخادم SQL مفعّل افتراضياً — والشهادات ذاتية التوقيع اختيارية لكل اتصال.',
           ],
         },
         {
-          icon: 'api',
           name: 'عميل API',
           points: [
             'سبع طرق، وترويسات مخصّصة وأجسام طلبات.',
@@ -442,7 +378,7 @@ const AR: SiteContent = {
       ],
     },
     agent: {
-      title: 'وكيل يعمل على المشروع، لا داخل فقاعة محادثة.',
+      title: 'وكيل برمجي يعمل على ملفات المشروع',
       lead: 'وضع Plan يمنع كل أداة تعديل حتى توافق على الخطة. وضع Build ينفّذ مع طلب إذن — والوكيل يتذكّر مشروعك بين الجلسات.',
       points: [
         'بثّ SSE حقيقي بظهور تدريجي؛ بطاقات `run_command` تعرض مخرجات الطرفية مباشرة؛ وكتابات الملفات قابلة للتراجع.',
@@ -451,27 +387,25 @@ const AR: SiteContent = {
         'خوادم MCP عبر Streamable HTTP توسّع أدواته؛ والقراءة فقط مسموحة أثناء التخطيط.',
         'التشغيلات الطويلة تنجو من مغادرة التطبيق: خدمة أمامية تُبقيها حيّة وتُبلغ بالإنجاز عبر إشعار.',
       ],
+      providersLabel: 'المزوّدون المدعومون',
       providers: ['OpenAI', 'Groq', 'Anthropic', 'Gemini', 'Ollama', 'OpenRouter', 'مخصّص'],
       providerNote: 'أحضر مفتاحك الخاص. لا مفاتيح تُشحن مع التطبيق ولا حصة مجانية. خادم Ollama المحلي محلي بالكامل.',
     },
     packages: {
-      title: 'كتالوج حزم، لا تخمين.',
+      title: 'كتالوج الحزم',
       lead: 'مكان واحد لتثبيت سلاسل الأدوات وإزالتها وفحصها.',
       points: [
         '21 لغة، وأربع قواعد بيانات (SQLite وPostgreSQL وMariaDB وRedis) وأدوات البناء الشائعة.',
         'أسماء الحزم تُتحقق مقابل المستودع الحيّ — غير المتاح يظهر غير متاح، لا كفشل تثبيت.',
         'التثبيتات تعمل في الخلفية وتنجو من مغادرة التطبيق وموت العملية وإعادة التشغيل.',
       ],
+      toolsLabel: 'أدوات البناء',
       tools: ['Gradle', 'Maven', 'CMake', 'Make', 'Cargo', 'Composer', 'npm', 'pip', 'uv'],
     },
   },
   performance: {
-    num: '04',
-    label: 'فلسفة الأداء',
-    title: 'مهندَس للهاتف الذي في يدك.',
+    title: 'الأداء على الأجهزة الضعيفة',
     sub: 'Larv Code مضبوط للأجهزة الأندرويد الضعيفة والشبكات غير المستقرة. لا مسرح قياسات — قرارات يمكنك التحقق منها في الشيفرة.',
-    claim: 'السرعة ليست ميزة تُضاف لاحقاً.',
-    claimSub: 'إنها شكل كل قرار.',
     principles: [
       {
         t: 'الإلغاء قبل التفاؤل',
@@ -508,10 +442,8 @@ const AR: SiteContent = {
     ],
   },
   languages: {
-    num: '05',
-    label: 'منظومة اللغات',
-    title: 'إحدى وعشرون لغة. تُثبَّت عند الطلب.',
-    sub: 'الـ APK لا يشحن أي بيئة تشغيل. كل سلسلة أدوات تثبيت حقيقي داخل بيئة لينكس المدمجة — أضف أو أزل أيّاً منها من الكتالوج.',
+    title: 'إحدى وعشرون لغة برمجة',
+    sub: 'الـ APK لا يشحن أي بيئة تشغيل. كل سلسلة أدوات تُثبَّت داخل بيئة لينكس المدمجة — أضف أو أزل أيّاً منها من الكتالوج.',
     tiles: TILES,
     also: 'أيضاً في الكتالوج: Swift · Scala · Groovy · Elixir · Haskell · Zig · Nim',
     databases: 'قواعد البيانات: SQLite · PostgreSQL · MariaDB · Redis',
@@ -519,9 +451,7 @@ const AR: SiteContent = {
     note: 'الرموز أعلاه من مجموعة أصول التطبيق نفسه (res/drawable)، محوّلة للويب.',
   },
   experience: {
-    num: '06',
-    label: 'تجربة المطوّر',
-    title: 'لماذا يكفي هاتف؟',
+    title: 'تفاصيل مصمَّمة للهاتف',
     items: [
       {
         t: 'شريط أدوات أولاً للهاتف',
@@ -532,7 +462,7 @@ const AR: SiteContent = {
         b: 'التبويبات وترتيبها والملف النشط ومواضع المؤشرات والمخازن غير المحفوظة تنجو من إنهاء التطبيق (`.larv/session.json`).',
       },
       {
-        t: 'تعامل حقيقي مع الملفات',
+        t: 'تعامل مع الملفات',
         b: 'إدخال/إخراج واعٍ بالترميز (UTF-8/UTF-16 مع BOM، وحفظ CRLF)، وحفظ ذري مع fsync، وحارس للملفات الكبيرة.',
       },
       {
@@ -544,15 +474,13 @@ const AR: SiteContent = {
         b: 'دليل مساعدة ثنائي اللغة (عربي وإنجليزي) يغطي كل ميزة مع اختصارات لوحة المفاتيح وحلول المشكلات.',
       },
       {
-        t: 'حدود صادقة',
-        b: 'arm64 مطلوب لتشغيل الكود؛ والإعداد الأول يحتاج إنترنت؛ والوكيل يحتاج مفتاح API خاصاً بك. لا شيء مخفي.',
+        t: 'حدود معروفة',
+        b: 'arm64 مطلوب لتشغيل الكود؛ والإعداد الأول يحتاج إنترنت؛ والوكيل يحتاج مفتاح API خاصاً بك.',
       },
     ],
   },
   faq: {
-    num: '07',
-    label: 'الأسئلة الشائعة',
-    title: 'أسئلة، بإجابات صادقة.',
+    title: 'الأسئلة الشائعة',
     items: [
       {
         q: 'أي الهواتف يمكنها تشغيل الكود؟',
@@ -585,45 +513,10 @@ const AR: SiteContent = {
     ],
   },
   install: {
-    num: '08',
-    label: 'التثبيت',
-    title: 'ثبّت في ثلاث خطوات.',
+    title: 'التثبيت والتحميل',
     sub: 'تنزيل مباشر من المطوّر — بلا متجر ولا حساب. اسمح بالتثبيت من المصادر غير المعروفة مرة واحدة فقط.',
-    rows: [
-      {
-        k: 'المتطلبات',
-        v: '`Android 7.0` فأحدث. تشغيل الأكواد يحتاج `arm64`، وهواتف `32-bit` تعمل كمحرر فقط.',
-      },
-      {
-        k: 'ملف APK مباشر',
-        v: 'ليس من `Google Play`. اسمح بالتثبيت من المتصفح، وقد يظهر تحذير أندرويد المعتاد.',
-      },
-      {
-        k: 'الإعداد الأول',
-        v: 'أول تشغيل ينزّل بيئة لينكس (بضع دقائق على اتصال بطيء)؛ بعدها تبدأ البرمجة.',
-      },
-      {
-        k: 'الخصوصية',
-        v: 'لا حساب ولا إعلانات ولا تتبّع ولا خادم للمطوّر. مشاريعك تبقى على هاتفك إلا حين تختار إرسالها.',
-      },
-      {
-        k: 'السعر',
-        v: 'مجاني. التبرعات اختيارية ولا تفتح ميزات.',
-      },
-      {
-        k: 'ما لا يدعمه',
-        v: '`Swing / JavaFX`، ومصحّح الأخطاء، و`Maven` متعدد الوحدات.',
-      },
-    ],
-    note: 'التحقق من SHA-256 متاح في قسم التحميل أسفل الصفحة.',
-  },
-  download: {
-    num: '09',
-    label: 'التحميل',
-    title: 'بلا حاسوب. بلا مختبر. بلا حدود.',
-    sub: 'بُني Larv Code بمهمة واحدة: أن يستطيع طلاب غزة تعلّم البرمجة وإطلاق برمجيات حقيقية بهاتف فقط. مجاني، مباشرة من المطوّر — بلا متجر ولا حساب.',
     cta: 'تحميل APK — مجاناً',
-    price: 'مجاني · بلا حساب',
+    price: 'مجاني، بلا حساب',
     meta: [
       { label: 'الإصدار', value: '1.1.1 (versionCode 3)' },
       { label: 'الحجم', value: '‎15.8 MB تقريباً' },
@@ -631,7 +524,7 @@ const AR: SiteContent = {
       { label: 'المعمارية', value: 'arm64 مطلوب لتشغيل الكود؛ الهواتف الأخرى تحصل على وضع المحرر فقط' },
       { label: 'السعر', value: 'مجاني — التبرعات اختيارية ولا تُطلب أبداً' },
     ],
-    stepsTitle: 'التثبيت في ثلاث خطوات',
+    stepsTitle: 'خطوات التثبيت',
     steps: [
       { title: 'نزّل ملف APK', p: 'نقرة واحدة؛ حجم الملف نحو 15.8 MB.' },
       {
@@ -643,17 +536,32 @@ const AR: SiteContent = {
         p: 'أول تشغيل ينزّل بيئة لينكس (بضع دقائق على اتصال بطيء)؛ بعدها أنت تبرمج.',
       },
     ],
+    requirementsTitle: 'قبل أن تبدأ',
+    rows: [
+      {
+        k: 'المتطلبات',
+        v: '`Android 7.0` فأحدث. تشغيل الأكواد يحتاج `arm64`، وهواتف `32-bit` تعمل كمحرر فقط.',
+      },
+      {
+        k: 'الخصوصية',
+        v: 'لا حساب ولا إعلانات ولا تتبّع ولا خادم للمطوّر. مشاريعك تبقى على هاتفك إلا حين تختار إرسالها.',
+      },
+      {
+        k: 'ما لا يدعمه',
+        v: '`Swing / JavaFX`، ومصحّح الأخطاء، و`Maven` متعدد الوحدات.',
+      },
+    ],
+    shaTitle: 'SHA-256 للبناء المنشور',
+    shaPending: 'يُنشر مع الإصدار',
     donateTitle: 'تبرعات اختيارية',
     donateText:
       'التبرعات تُبقي التطوير والاختبار على أجهزة حقيقية ودعم اللغات الجديدة مستمراً. لا تفتح ميزات أبداً ولا تزيل حدوداً. محفظة PayPal:',
     walletLabel: 'محفظة PayPal',
-    shaTitle: 'SHA-256 للبناء المنشور',
-    shaPending: 'يُنشر مع الإصدار',
-    note: 'APK مباشر: هذا التطبيق ليس على Google Play. تُطبع البصمة بجانب كل إصدار.',
+    note: 'APK مباشر: هذا التطبيق ليس على Google Play. تُطبع بصمة SHA-256 بجانب كل إصدار.',
     pendingToast: 'سيُعلَن رابط التحميل مع الإصدار — تحقّق قريباً.',
   },
   footer: {
-    tagline: 'بيئة تطوير حقيقية للهاتف الذي تملكه — مجانية، تعمل دون اتصال، لطلاب غزة.',
+    tagline: 'بيئة تطوير أندرويد مجانية لطلاب غزة. تعمل دون اتصال بعد الإعداد الأول، وبلا حساب ولا تتبّع.',
     builtLine: 'صُنع لطلاب غزة',
     colProduct: 'المنتج',
     colLegal: 'قانوني',
@@ -661,8 +569,7 @@ const AR: SiteContent = {
     privacy: 'سياسة الخصوصية',
     terms: 'الشروط والأحكام',
     copyright: 'كل الحقوق محفوظة.',
-    noTrack: 'بلا كوكيز · بلا تتبّع',
-    manifesto: 'صُنع حيث ينقطع الكهرباء، لأناس يواصلون البرمجة رغم كل شيء.',
+    noTrack: 'بلا كوكيز ولا تتبّع',
     university: 'جامعة فلسطين',
   },
   legal: {
@@ -679,15 +586,12 @@ const AR: SiteContent = {
 
 const EN: SiteContent = {
   meta: {
-    title: 'Larv Code — a real IDE for Android, built for the students of Gaza',
+    title: 'Larv Code — a free Android IDE built for the students of Gaza',
     description:
-      'Larv Code is a free, offline-first Android IDE for students who have a phone but no laptop: a real Monaco editor, real Linux toolchains (javac, python3, node, clang++), a VT100 terminal, SQL workbench, API client and an AI coding agent — no account, no ads, no tracking.',
+      'Larv Code is a free, offline-first Android IDE for students who have a phone but no laptop: a Monaco editor, Linux toolchains (javac, python3, node, clang++), a VT100 terminal, SQL workbench, API client and an AI coding agent — no account, no ads, no tracking.',
   },
   ui: {
     skip: 'Skip to content',
-    menu: 'Menu',
-    language: 'Language',
-    langShort: 'العربية',
     download: 'Download APK',
     downloadShort: 'Download',
     breadcrumb: 'Breadcrumb',
@@ -701,107 +605,94 @@ const EN: SiteContent = {
     instagram: 'Instagram',
     copy: 'Copy',
     copied: 'Copied',
-    menuLabel: 'Toggle menu',
+    menuLabel: 'Open menu',
+    closeMenuLabel: 'Close menu',
     mainNav: 'Main',
     tocLabel: 'On this page',
-    apkLink: 'Download',
   },
   nav: [
     { label: 'Features', href: '#features' },
     { label: 'Surfaces', href: '#showcase' },
+    { label: 'Architecture', href: '#built' },
     { label: 'Languages', href: '#languages' },
     { label: 'FAQ', href: '#faq' },
     { label: 'Install', href: '#install' },
   ],
   hero: {
-    kicker: 'Larv Code — Android IDE — v1.1.1',
-    logoAlt: 'Larv Code logo',
-    title: 'A real IDE for the phone you already own.',
-    sub: 'For the students of Gaza who have a phone and no laptop. A real Monaco editor, real Linux toolchains via Termux and proot, a VT100 terminal, SQL workbench, API client and an AI coding agent — on the phone itself.',
-    ctaPrimary: 'Download version 1.1.1',
-    ctaSecondary: 'See what it does',
-    note: 'Free · no account · no tracking',
-    buildLine: '15.8 MB · Android 7.0+ · arm64',
+    title: 'Write, compile and run code on your phone.',
+    sub: 'Larv Code is a free Android IDE for students in Gaza who have a phone and no laptop: a Monaco editor, Linux toolchains via Termux and proot, a VT100 terminal, SQL workbench, API client and an AI coding agent — in one app.',
+    ctaPrimary: 'Download APK — version 1.1.1',
+    ctaSecondary: 'Browse features',
+    facts: [
+      { k: 'Version', v: '1.1.1' },
+      { k: 'Size', v: '≈15.8 MB' },
+      { k: 'Android', v: '7.0 or newer' },
+      { k: 'Architecture', v: 'arm64 to run code' },
+      { k: 'Price', v: 'Free, no account' },
+    ],
     terminalTitle: 'Terminal',
     terminal: TERMINAL,
-    stripLabel: '21 languages · installed on demand',
   },
   features: {
-    num: '01',
-    label: 'Features',
-    title: 'Everything you need to code, inside one phone.',
-    sub: 'Editor, terminal, databases, API client and an AI agent — real tools, not mock interfaces.',
-    cards: [
+    title: 'What the app includes',
+    sub: 'An editor, a terminal, databases, an API client and a coding agent — tools that live inside the app and work offline after the first setup.',
+    items: [
       {
-        icon: 'code',
         title: 'Editor',
         body: '`Monaco 0.45`, the `VS Code` engine itself, with member completion after `.`, auto-import, and unsaved buffers restored.',
       },
       {
-        icon: 'terminal',
         title: 'Terminal',
-        body: '`VT100` over a real `PTY`, with an extra-keys bar, full-screen mode and external keyboard support.',
+        body: '`VT100` over a `PTY`, with an extra-keys bar, full-screen mode and external keyboard support.',
       },
       {
-        icon: 'database',
         title: 'Databases',
         body: '`SQLite`, `PostgreSQL` and `SQL Server`, with result grids and connections saved per project.',
       },
       {
-        icon: 'zap',
         title: 'API client',
         body: '`GET`, `POST`, `PUT`, `PATCH`, `DELETE` and more, plus testing a server running on the same phone.',
       },
       {
-        icon: 'package',
         title: 'Build tools',
         body: '`Gradle`, `Maven`, `CMake`, `Make`, `Cargo`, `Composer`, `npm`, `pip`, `uv` — from the package catalog.',
       },
       {
-        icon: 'wifi-off',
-        title: 'Offline',
+        title: 'Offline work',
         body: 'After the one-time setup (a single Linux environment download), editing and running code need no connection.',
       },
     ],
   },
   showcase: {
-    num: '02',
-    label: 'Showcase',
-    title: 'Six surfaces. One window.',
-    sub: 'Editor, run pipeline, terminal, SQL workbench, agent and API client live in a single Android activity — no tabs to nowhere, no context switching between apps.',
+    title: 'The six surfaces',
+    sub: 'Editor, run pipeline, terminal, SQL workbench, agent and API client live in a single Android activity.',
     items: [
       {
-        num: 'S-01',
         name: 'Editor',
         meta: 'Monaco 0.45',
         desc: 'The VS Code engine, tuned for touch: member completion after `.`, auto-import from stdlib and project indexes, five themes, and a symbol bar for `{}`, tabs and operators.',
       },
       {
-        num: 'S-02',
         name: 'Run & Problems',
-        meta: 'Real compiler output',
-        desc: 'Real `javac`, `python3`, `node` and `clang++` output, parsed into a Problems list. Tap an error and the cursor lands on the line that caused it.',
+        meta: 'Compiler output',
+        desc: '`javac`, `python3`, `node` and `clang++` output, parsed into a Problems list. Tap an error and the cursor lands on the line that caused it.',
       },
       {
-        num: 'S-03',
         name: 'Terminal',
-        meta: 'VT100 over a real PTY',
-        desc: 'A shell, not a log viewer: prompt, echo, line editing and job control, with an extra-keys bar for phone keyboards and full-screen scrollback.',
+        meta: 'VT100 over PTY',
+        desc: 'A full shell: prompt, echo, line editing and job control, with an extra-keys bar for phone keyboards and full-screen scrollback.',
       },
       {
-        num: 'S-04',
         name: 'SQL Workbench',
         meta: 'SQLite · PostgreSQL · MSSQL',
         desc: 'Run `.sql` files, browse schemas and read result tables. Microsoft’s `mssql-jdbc` driver ships inside the app; passwords live in a project-local pgpass.',
       },
       {
-        num: 'S-05',
         name: 'Larv agent',
         meta: 'Plan & Build modes',
         desc: 'A coding agent that reads and edits your project, runs commands, keeps a plan visible, streams its reply, and remembers per project between sessions.',
       },
       {
-        num: 'S-06',
         name: 'API client',
         meta: 'Localhost friendly',
         desc: '`GET`, `POST`, `PUT`, `PATCH`, `DELETE`, `HEAD` and `OPTIONS` with custom headers and body. Test the web server running on the same phone, then keep the request.',
@@ -810,27 +701,25 @@ const EN: SiteContent = {
     note: 'Interface descriptions reflect the shipped app. Screenshots are added only when captured on a real device.',
   },
   built: {
-    num: '03',
-    label: 'Built for developers',
-    title: 'Not a toy interpreter. A real machine.',
-    sub: 'Until now a phone could edit code. Larv Code compiles and runs it on a real Linux toolchain — the same tools you would use on a laptop.',
+    title: 'How code is compiled and run',
+    sub: 'No language runtime ships in the APK. Every language runs on a Linux toolchain installed inside an embedded prefix (Termux bootstrap and proot).',
     toolchain: {
-      title: 'Real toolchains. Zero bundled runtimes.',
-      lead: 'One rule defines the project: no language runtime is ever bundled in the APK. Every language runs on a real toolchain installed inside an embedded Linux prefix.',
+      title: 'Linux toolchains, no bundled runtimes',
+      lead: 'One rule defines the project: no language runtime is bundled in the APK. Every language runs on a toolchain installed inside an embedded Linux prefix.',
       flow: [
         { k: 'The APK', v: '≈15.8 MB. Editor, UI and orchestration only — no compilers, no interpreters.' },
         { k: 'The Linux prefix', v: 'A one-time download installs a Termux bootstrap and proot into app storage.' },
         { k: 'The toolchain', v: 'javac · python3 · node · clang++ · sqlite3 · psql — installed from the catalog.' },
       ],
       points: [
-        'Java compiles with `javac` and runs on a **real JRE** (OpenJDK 17/21); incremental builds are tracked with `.larv-stamp`.',
+        'Java compiles with `javac` and runs on **OpenJDK 17/21**; incremental builds are tracked with `.larv-stamp`.',
         'Interactive stdin stays open in every language — `Scanner`, `input()` and `readline` behave as on a desktop.',
-        'Entry-point aware: Run enables only for files with a real `main`. Project builds scaffold `build.gradle`, `pom.xml`, `CMakeLists.txt`, `Makefile`, `package.json`, `Cargo.toml`, `go.mod`.',
+        'Entry-point aware: Run enables only for files with a `main`. Project builds scaffold `build.gradle`, `pom.xml`, `CMakeLists.txt`, `Makefile`, `package.json`, `Cargo.toml`, `go.mod`.',
       ],
       note: 'After the one-time setup, editing and running need no network at all.',
     },
     editor: {
-      title: 'The VS Code engine, tuned for a phone.',
+      title: 'The Monaco editor',
       lead: 'Monaco 0.45 — the same editor that powers VS Code — with completion and navigation that respect a touchscreen.',
       specs: [
         { k: 'Completion', v: 'Member completion after `.`: `StringBuilder sb.` offers `append`, `reverse`. Primitives via boxing; stdlib and project symbols indexed.' },
@@ -842,20 +731,18 @@ const EN: SiteContent = {
       ],
     },
     tools: {
-      title: 'The everyday tools are already inside.',
-      lead: 'A terminal, a database workbench and an HTTP client — each one a first-class surface, not an afterthought.',
+      title: 'Terminal, SQL workbench and API client',
+      lead: 'Three complete surfaces built into the app: a terminal, a database workbench and an HTTP client.',
       items: [
         {
-          icon: 'tool_terminal',
           name: 'Terminal',
           points: [
-            'VT100 over a real PTY with prompt, echo, line editing and job control.',
+            'VT100 over a PTY with prompt, echo, line editing and job control.',
             'Extra keys for Esc, Tab and arrows; full-screen mode with PgUp/PgDn.',
             'External keyboard mode enables shortcuts automatically and shows the state.',
           ],
         },
         {
-          icon: 'database',
           name: 'SQL workbench',
           points: [
             'Browse **SQLite**, **PostgreSQL** and **Microsoft SQL Server**.',
@@ -865,7 +752,6 @@ const EN: SiteContent = {
           ],
         },
         {
-          icon: 'api',
           name: 'API client',
           points: [
             'Seven methods, custom headers and request bodies.',
@@ -876,36 +762,34 @@ const EN: SiteContent = {
       ],
     },
     agent: {
-      title: 'An agent that works on the project, not in a chat bubble.',
+      title: 'A coding agent that works on your project files',
       lead: 'Plan mode blocks every mutating tool until you approve the plan. Build mode executes with permission prompts — and the agent remembers your project between sessions.',
       points: [
-        'Real SSE streaming with a typewriter reveal; `run_command` cards show live terminal output; file writes are undoable.',
+        'SSE streaming with a typewriter reveal; `run_command` cards show live terminal output; file writes are undoable.',
         'Plan mode drafts first and mutates nothing until approved. Build mode asks before sensitive tools — answerable from a notification without opening the app.',
         'A per-project memory notebook and `.larvrules` are injected into every future session.',
         'MCP servers over Streamable HTTP extend its tools; read-only ones are allowed while planning.',
         'Long runs survive leaving the app: a foreground service keeps them alive and reports completion by notification.',
       ],
+      providersLabel: 'Supported providers',
       providers: ['OpenAI', 'Groq', 'Anthropic', 'Gemini', 'Ollama', 'OpenRouter', 'Custom'],
       providerNote: 'Bring your own key. No keys ship with the app and there is no free quota. A local Ollama server is fully local.',
     },
     packages: {
-      title: 'A package catalog, not a guess.',
+      title: 'Package catalog',
       lead: 'One place to install, remove and inspect toolchains.',
       points: [
         '21 languages, four databases (SQLite, PostgreSQL, MariaDB, Redis) and the common build tools.',
         'Package names are validated against the live repository — unavailable items are shown as unavailable, not as failed installs.',
         'Installs run in the background and survive leaving the app, process death and reboot.',
       ],
+      toolsLabel: 'Build tools',
       tools: ['Gradle', 'Maven', 'CMake', 'Make', 'Cargo', 'Composer', 'npm', 'pip', 'uv'],
     },
   },
   performance: {
-    num: '04',
-    label: 'Performance philosophy',
-    title: 'Engineered for the phone in your hand.',
+    title: 'Performance on low-end phones',
     sub: 'Larv Code is tuned for low-end Android devices and unreliable networks. No benchmark theater — decisions you can verify in the source.',
-    claim: 'Speed is not a feature you add later.',
-    claimSub: 'It is the shape of every decision.',
     principles: [
       {
         t: 'Cancellation over optimism',
@@ -942,10 +826,8 @@ const EN: SiteContent = {
     ],
   },
   languages: {
-    num: '05',
-    label: 'Language ecosystem',
-    title: 'Twenty-one languages. Installed on demand.',
-    sub: 'The APK ships zero runtimes. Every toolchain is a real install inside the embedded Linux environment — add or remove any of them from the catalog.',
+    title: 'Twenty-one programming languages',
+    sub: 'The APK ships no runtimes. Every toolchain is installed inside the embedded Linux environment — add or remove any of them from the catalog.',
     tiles: TILES,
     also: 'Also in the catalog: Swift · Scala · Groovy · Elixir · Haskell · Zig · Nim',
     databases: 'Databases: SQLite · PostgreSQL · MariaDB · Redis',
@@ -953,9 +835,7 @@ const EN: SiteContent = {
     note: 'The marks above are the app’s own asset set (res/drawable), converted for the web.',
   },
   experience: {
-    num: '06',
-    label: 'Developer experience',
-    title: 'Why a phone can be enough.',
+    title: 'Details built for phone use',
     items: [
       {
         t: 'Phone-first toolbar',
@@ -966,7 +846,7 @@ const EN: SiteContent = {
         b: 'Tabs, order, active file, cursor positions and unsaved buffers survive the app being killed (`.larv/session.json`).',
       },
       {
-        t: 'Real file handling',
+        t: 'File handling',
         b: 'Encoding-aware I/O (UTF-8/UTF-16 with BOM, CRLF preserved), atomic fsynced saves and a large-file guard.',
       },
       {
@@ -978,15 +858,13 @@ const EN: SiteContent = {
         b: 'A bilingual English and Arabic help guide covers every feature, with keyboard shortcuts and troubleshooting.',
       },
       {
-        t: 'Honest limits',
-        b: 'arm64 is required to run code; first setup needs internet; the agent needs your own API key. Nothing is hidden.',
+        t: 'Known limits',
+        b: 'arm64 is required to run code; first setup needs internet; the agent needs your own API key.',
       },
     ],
   },
   faq: {
-    num: '07',
-    label: 'FAQ',
-    title: 'Questions, answered honestly.',
+    title: 'Frequently asked questions',
     items: [
       {
         q: 'Which phones can run code?',
@@ -1019,45 +897,10 @@ const EN: SiteContent = {
     ],
   },
   install: {
-    num: '08',
-    label: 'Install',
-    title: 'Install in three steps.',
+    title: 'Install and download',
     sub: 'A direct download from the developer — no store, no account. Allow unknown sources once, and you are set.',
-    rows: [
-      {
-        k: 'Requirements',
-        v: '`Android 7.0` or newer. Running code needs `arm64`; `32-bit` phones work as an editor only.',
-      },
-      {
-        k: 'Direct APK',
-        v: 'Not from `Google Play`. Allow installing from your browser, and Android may show its usual warning.',
-      },
-      {
-        k: 'First setup',
-        v: 'First launch downloads the Linux environment (a few minutes on slow connections); after that you are coding.',
-      },
-      {
-        k: 'Privacy',
-        v: 'No account, no ads, no tracking and no developer server. Your projects stay on your phone unless you choose to send them.',
-      },
-      {
-        k: 'Price',
-        v: 'Free. Optional donations never unlock features.',
-      },
-      {
-        k: 'Not supported',
-        v: '`Swing / JavaFX`, the debugger, and multi-module `Maven`.',
-      },
-    ],
-    note: 'SHA-256 verification is available in the download section below.',
-  },
-  download: {
-    num: '09',
-    label: 'Download',
-    title: 'No laptop. No lab. No limits.',
-    sub: 'Larv Code was built with one mission: students in Gaza should be able to learn and ship real software with nothing but a phone. Free, direct from the developer — no store, no account.',
     cta: 'Download APK — free',
-    price: 'Free · no account',
+    price: 'Free, no account',
     meta: [
       { label: 'Version', value: '1.1.1 (versionCode 3)' },
       { label: 'Size', value: '≈15.8 MB' },
@@ -1065,7 +908,7 @@ const EN: SiteContent = {
       { label: 'Architecture', value: 'arm64 required to run code; other phones get editor-only mode' },
       { label: 'Price', value: 'Free — optional donations are never required' },
     ],
-    stepsTitle: 'Install in three steps',
+    stepsTitle: 'Install steps',
     steps: [
       { title: 'Download the APK', p: 'One tap; the file is about 15.8 MB.' },
       {
@@ -1077,17 +920,32 @@ const EN: SiteContent = {
         p: 'First launch downloads the Linux environment (a few minutes on slow connections); after that you are coding.',
       },
     ],
+    requirementsTitle: 'Before you start',
+    rows: [
+      {
+        k: 'Requirements',
+        v: '`Android 7.0` or newer. Running code needs `arm64`; `32-bit` phones work as an editor only.',
+      },
+      {
+        k: 'Privacy',
+        v: 'No account, no ads, no tracking and no developer server. Your projects stay on your phone unless you choose to send them.',
+      },
+      {
+        k: 'Not supported',
+        v: '`Swing / JavaFX`, the debugger, and multi-module `Maven`.',
+      },
+    ],
+    shaTitle: 'SHA-256 of the published build',
+    shaPending: 'Published with the release',
     donateTitle: 'Optional donations',
     donateText:
       'Donations keep development, real-device testing and new language support going. They never unlock features and never remove limits. PayPal wallet:',
     walletLabel: 'PayPal wallet',
-    shaTitle: 'SHA-256 of the published build',
-    shaPending: 'Published with the release',
-    note: 'Direct APK: this app is not on Google Play. The hash is printed next to every release.',
+    note: 'Direct APK: this app is not on Google Play. The SHA-256 hash is printed next to every release.',
     pendingToast: 'The download link will be announced with the release — check back soon.',
   },
   footer: {
-    tagline: 'A real IDE for the phone you already own — free, offline-first, built for the students of Gaza.',
+    tagline: 'A free Android IDE for students in Gaza. Works offline after the first setup, with no account and no tracking.',
     builtLine: 'Built for the students of Gaza',
     colProduct: 'Product',
     colLegal: 'Legal',
@@ -1095,8 +953,7 @@ const EN: SiteContent = {
     privacy: 'Privacy Policy',
     terms: 'Terms & Conditions',
     copyright: 'All rights reserved.',
-    noTrack: 'No cookies · No tracking',
-    manifesto: 'Made where the power goes out, for the people who keep coding anyway.',
+    noTrack: 'No cookies, no tracking',
     university: 'University of Palestine',
   },
   legal: {
@@ -1110,6 +967,3 @@ const EN: SiteContent = {
 }
 
 export const CONTENT: Record<Lang, SiteContent> = { ar: AR, en: EN }
-
-/** Backwards-compatible English export (used by nothing new, kept for safety). */
-export const NAV = EN.nav

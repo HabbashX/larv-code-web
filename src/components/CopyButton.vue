@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onBeforeUnmount, ref } from 'vue'
 
 import Icon from './Icon.vue'
 
@@ -31,6 +31,10 @@ async function copy(): Promise<void> {
     copied.value = false
   }, 1600)
 }
+
+onBeforeUnmount(() => {
+  if (timer) clearTimeout(timer)
+})
 </script>
 
 <template>

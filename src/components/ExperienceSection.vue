@@ -2,23 +2,18 @@
 import { content } from '@/i18n'
 
 import RichText from './RichText.vue'
-import SectionHead from './SectionHead.vue'
+import SectionLayout from './SectionLayout.vue'
 
 const c = content
 </script>
 
 <template>
-  <section class="sec" id="experience">
-    <div class="wrap">
-      <SectionHead :num="c.experience.num" :label="c.experience.label" :title="c.experience.title" />
-
-      <div class="xp">
-        <article v-for="(item, i) in c.experience.items" :key="item.t" class="xp__item reveal" v-reveal>
-          <span class="xp__num mono">{{ String(i + 1).padStart(2, '0') }}</span>
-          <h3>{{ item.t }}</h3>
-          <p><RichText :text="item.b" /></p>
-        </article>
-      </div>
-    </div>
-  </section>
+  <SectionLayout id="experience" :title="c.experience.title">
+    <ul class="detail-grid">
+      <li v-for="item in c.experience.items" :key="item.t" class="detail-grid__item">
+        <h3>{{ item.t }}</h3>
+        <p><RichText :text="item.b" /></p>
+      </li>
+    </ul>
+  </SectionLayout>
 </template>

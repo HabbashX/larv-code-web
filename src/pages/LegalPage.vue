@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
-import Icon from '@/components/Icon.vue'
 import RichText from '@/components/RichText.vue'
 import { LEGAL } from '@/content/legal'
 import { content, lang } from '@/i18n'
@@ -16,27 +15,21 @@ const docData = computed(() => LEGAL[lang.value][props.doc])
   <div class="legal">
     <div class="wrap">
       <header class="legal__head">
-        <nav class="crumbs mono" :aria-label="c.ui.breadcrumb">
+        <nav class="crumbs" :aria-label="c.ui.breadcrumb">
           <a href="../">Larv Code</a>
           <span aria-hidden="true">/</span>
           <span>{{ docData.title }}</span>
         </nav>
         <h1 class="legal__title">{{ docData.title }}</h1>
-        <div class="legal__meta">
-          <span class="pill">
-            <Icon name="clock" :size="13" />
-            {{ c.ui.lastUpdated }} <strong>{{ docData.lastUpdated }}</strong>
-          </span>
-          <span class="pill">
-            <Icon name="smartphone" :size="13" />
-            {{ c.ui.alsoInApp }}
-          </span>
-        </div>
+        <p class="legal__meta">
+          <span>{{ c.ui.lastUpdated }}: <strong>{{ docData.lastUpdated }}</strong></span>
+          <span>{{ c.ui.alsoInApp }}</span>
+        </p>
       </header>
 
       <div class="legal__layout">
         <nav class="legal__toc" :aria-label="c.ui.tocLabel">
-          <h4 class="micro">{{ c.ui.onThisPage }}</h4>
+          <h2 class="legal__toc-title">{{ c.ui.onThisPage }}</h2>
           <a v-for="s in docData.sections" :key="s.id" :href="`#${s.id}`">{{ s.title }}</a>
         </nav>
 
@@ -58,7 +51,7 @@ const docData = computed(() => LEGAL[lang.value][props.doc])
               </ul>
               <ol v-else>
                 <li v-for="(item, j) in block.items" :key="j">
-                  <span class="legal__ol mono">{{ j + 1 }}</span>
+                  <span class="legal__ol">{{ j + 1 }}.</span>
                   <span><RichText :text="item" /></span>
                 </li>
               </ol>

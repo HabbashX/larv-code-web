@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import BuiltSection from '@/components/BuiltSection.vue'
-import DownloadSection from '@/components/DownloadSection.vue'
 import ExperienceSection from '@/components/ExperienceSection.vue'
 import FaqSection from '@/components/FaqSection.vue'
 import FeaturesSection from '@/components/FeaturesSection.vue'
@@ -21,5 +20,4 @@ import ShowcaseSection from '@/components/ShowcaseSection.vue'
   <ExperienceSection />
   <FaqSection />
   <InstallSection />
-  <DownloadSection />
 </template>
