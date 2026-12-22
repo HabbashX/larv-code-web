@@ -7,7 +7,7 @@ const c = content
 </script>
 
 <template>
-  <SectionLayout id="languages" :title="c.languages.title" :sub="c.languages.sub">
+  <SectionLayout id="languages" :title="c.languages.title" :sub="c.languages.sub" decor="a">
     <ul class="lang-grid">
       <li v-for="item in c.languages.tiles" :key="item.icon" class="lang-grid__cell">
         <img

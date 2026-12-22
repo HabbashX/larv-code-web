@@ -145,6 +145,363 @@ code {
   top: 10px;
 }
 
+/* ------------------------------------------------------------- geometry */
+
+.geo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.geo__circle {
+  display: none;
+  position: absolute;
+  border-radius: 50%;
+}
+
+.geo__shape {
+  display: none;
+  position: absolute;
+  height: auto;
+  animation: geo-float 6s ease-in-out infinite alternate;
+}
+
+/* only the marks a variant asks for are rendered visible */
+.geo--hero .geo__circle,
+.geo--hero .geo__shape,
+.geo--a .geo__circle--1,
+.geo--a .geo__circle--2,
+.geo--a .geo__circle--3,
+.geo--a .geo__shape--triangle,
+.geo--a .geo__shape--code,
+.geo--a .geo__shape--plus,
+.geo--b .geo__circle--1,
+.geo--b .geo__circle--2,
+.geo--b .geo__circle--3,
+.geo--b .geo__shape--cube,
+.geo--b .geo__shape--ring,
+.geo--b .geo__shape--triangle,
+.geo--c .geo__circle--1,
+.geo--c .geo__circle--2,
+.geo--c .geo__circle--3,
+.geo--c .geo__shape--square,
+.geo--c .geo__shape--plus,
+.geo--c .geo__shape--ring,
+.geo--legal .geo__circle--1,
+.geo--legal .geo__circle--2,
+.geo--legal .geo__circle--3,
+.geo--legal .geo__shape--cube,
+.geo--legal .geo__shape--triangle,
+.geo--legal .geo__shape--ring,
+.geo--footer .geo__circle--1,
+.geo--footer .geo__circle--2,
+.geo--footer .geo__circle--3,
+.geo--footer .geo__shape--cube,
+.geo--footer .geo__shape--plus,
+.geo--footer .geo__shape--ring {
+  display: block;
+}
+
+.geo__shape--cube {
+  animation-delay: -1s;
+}
+.geo__shape--triangle {
+  animation-delay: -2.2s;
+}
+.geo__shape--code {
+  animation-delay: -3.1s;
+}
+.geo__shape--ring {
+  animation-delay: -4.3s;
+}
+.geo__shape--plus {
+  animation-delay: -0.6s;
+}
+.geo__shape--square {
+  animation-delay: -2.7s;
+}
+
+@keyframes geo-float {
+  from {
+    transform: translateY(-8px) rotate(-6deg);
+  }
+  to {
+    transform: translateY(10px) rotate(7deg);
+  }
+}
+
+/* hero — full-strength brand circles and floating marks */
+.geo--hero .geo__circle--1 {
+  top: -270px;
+  left: -270px;
+  width: 500px;
+  height: 500px;
+  background: #d92f88;
+}
+.geo--hero .geo__circle--2 {
+  top: -160px;
+  left: -160px;
+  width: 290px;
+  height: 290px;
+  background: #f26b2a;
+}
+.geo--hero .geo__circle--3 {
+  right: -260px;
+  bottom: -260px;
+  width: 440px;
+  height: 440px;
+  background: #2c1f9e;
+}
+.geo--hero .geo__circle--4 {
+  right: -150px;
+  bottom: -150px;
+  width: 250px;
+  height: 250px;
+  background: #12a99a;
+}
+
+.geo--hero .geo__shape--cube {
+  left: 47%;
+  top: 12px;
+  width: 60px;
+}
+.geo--hero .geo__shape--triangle {
+  left: 3.5%;
+  bottom: 24%;
+  width: 36px;
+}
+.geo--hero .geo__shape--code {
+  left: 27%;
+  bottom: 5%;
+  width: 48px;
+}
+.geo--hero .geo__shape--ring {
+  right: 3.5%;
+  top: 24px;
+  width: 30px;
+}
+.geo--hero .geo__shape--plus {
+  right: 29%;
+  top: 16px;
+  width: 24px;
+}
+.geo--hero .geo__shape--square {
+  right: 6%;
+  bottom: 12px;
+  width: 30px;
+}
+
+/* section clusters — soft circle behind the heading, solid circle at the
+   bottom edge, small outlined marks in the padding bands */
+.geo--a .geo__circle--1 {
+  inset-inline-start: -160px;
+  top: -160px;
+  width: 360px;
+  height: 360px;
+  background: #d92f88;
+  opacity: 0.34;
+}
+.geo--a .geo__circle--2 {
+  inset-inline-end: -60px;
+  bottom: -78px;
+  width: 140px;
+  height: 140px;
+  background: #12a99a;
+}
+.geo--a .geo__circle--3 {
+  inset-inline-start: 31%;
+  bottom: 16px;
+  width: 22px;
+  height: 22px;
+  background: #ffb020;
+}
+.geo--a .geo__circle--4 {
+  display: none;
+}
+.geo--a .geo__shape--triangle {
+  inset-inline-end: 7%;
+  top: 14px;
+  width: 28px;
+}
+.geo--a .geo__shape--code {
+  inset-inline-start: 4.5%;
+  top: 44%;
+  width: 52px;
+}
+.geo--a .geo__shape--plus {
+  inset-inline-end: 24%;
+  bottom: 16px;
+  width: 18px;
+}
+
+.geo--b .geo__circle--1 {
+  inset-inline-end: -170px;
+  top: -170px;
+  width: 380px;
+  height: 380px;
+  background: #2c1f9e;
+  opacity: 0.88;
+}
+.geo--b .geo__circle--2 {
+  inset-inline-start: -60px;
+  bottom: -84px;
+  width: 150px;
+  height: 150px;
+  background: #f26b2a;
+}
+.geo--b .geo__circle--3 {
+  inset-inline-end: 34%;
+  bottom: 18px;
+  width: 20px;
+  height: 20px;
+  background: #ff5faa;
+}
+.geo--b .geo__circle--4 {
+  display: none;
+}
+.geo--b .geo__shape--cube {
+  inset-inline-start: 6%;
+  top: 14px;
+  width: 30px;
+}
+.geo--b .geo__shape--ring {
+  inset-inline-end: 4.5%;
+  top: 46%;
+  width: 44px;
+}
+.geo--b .geo__shape--triangle {
+  inset-inline-start: 22%;
+  bottom: 14px;
+  width: 20px;
+}
+
+.geo--c .geo__circle--1 {
+  inset-inline-start: -150px;
+  top: -150px;
+  width: 360px;
+  height: 360px;
+  background: #12a99a;
+  opacity: 0.3;
+}
+.geo--c .geo__circle--2 {
+  inset-inline-end: -64px;
+  bottom: -84px;
+  width: 150px;
+  height: 150px;
+  background: #9d7bff;
+}
+.geo--c .geo__circle--3 {
+  inset-inline-start: 36%;
+  bottom: 16px;
+  width: 20px;
+  height: 20px;
+  background: #ff8a45;
+}
+.geo--c .geo__circle--4 {
+  display: none;
+}
+.geo--c .geo__shape--square {
+  inset-inline-end: 8%;
+  top: 12px;
+  width: 28px;
+}
+.geo--c .geo__shape--plus {
+  inset-inline-start: 4.5%;
+  top: 48%;
+  width: 26px;
+}
+.geo--c .geo__shape--ring {
+  inset-inline-end: 28%;
+  bottom: 16px;
+  width: 18px;
+}
+
+/* legal pages */
+.geo--legal .geo__circle--1 {
+  inset-inline-start: -130px;
+  top: -190px;
+  width: 340px;
+  height: 340px;
+  background: #2c1f9e;
+  opacity: 0.88;
+}
+.geo--legal .geo__circle--2 {
+  inset-inline-end: -60px;
+  bottom: -76px;
+  width: 140px;
+  height: 140px;
+  background: #12a99a;
+}
+.geo--legal .geo__circle--3 {
+  inset-inline-start: 30%;
+  top: 30px;
+  width: 20px;
+  height: 20px;
+  background: #ffb020;
+}
+.geo--legal .geo__circle--4 {
+  display: none;
+}
+.geo--legal .geo__shape--cube {
+  inset-inline-end: 5%;
+  top: 12px;
+  width: 30px;
+}
+.geo--legal .geo__shape--triangle {
+  inset-inline-start: 6%;
+  top: 52%;
+  width: 24px;
+}
+.geo--legal .geo__shape--ring {
+  inset-inline-start: 40%;
+  bottom: 18px;
+  width: 20px;
+}
+
+/* footer */
+.geo--footer .geo__circle--1 {
+  inset-inline-start: -140px;
+  bottom: -180px;
+  width: 320px;
+  height: 320px;
+  background: #d92f88;
+  opacity: 0.24;
+}
+.geo--footer .geo__circle--2 {
+  inset-inline-end: 7%;
+  top: 12px;
+  width: 18px;
+  height: 18px;
+  background: #ffb020;
+}
+.geo--footer .geo__circle--3 {
+  inset-inline-end: 44%;
+  bottom: 4px;
+  width: 12px;
+  height: 12px;
+  background: #12a99a;
+}
+.geo--footer .geo__circle--4 {
+  display: none;
+}
+.geo--footer .geo__shape--cube {
+  inset-inline-end: 20%;
+  top: 8px;
+  width: 26px;
+}
+.geo--footer .geo__shape--plus {
+  inset-inline-start: 36%;
+  top: 12px;
+  width: 18px;
+}
+.geo--footer .geo__shape--ring {
+  inset-inline-end: 30%;
+  bottom: 2px;
+  width: 16px;
+}
+
 /* --------------------------------------------------------------- type */
 
 .h2 {
@@ -409,10 +766,14 @@ code {
 /* ---------------------------------------------------------------- hero */
 
 .hero {
+  position: relative;
+  overflow: clip;
   padding-block: clamp(28px, 4vw, 48px) clamp(32px, 4vw, 52px);
 }
 
 .hero__grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: clamp(24px, 4vw, 56px);
@@ -421,6 +782,11 @@ code {
 
 .hero__copy {
   min-width: 0;
+}
+
+.hero__logo {
+  margin-bottom: 16px;
+  filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.45));
 }
 
 .hero__title {
@@ -514,12 +880,16 @@ code {
 /* ------------------------------------------------------------ sections */
 
 .sec {
+  position: relative;
+  overflow: clip;
   padding-block: var(--sec-y);
   border-top: 1px solid var(--line);
   scroll-margin-top: calc(var(--hdr-h) + 8px);
 }
 
 .sec__grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: minmax(190px, 260px) minmax(0, 1fr);
   gap: clamp(24px, 4.5vw, 64px);
@@ -625,6 +995,27 @@ code {
 }
 
 .doc-block__lead {
+  min-width: 0;
+}
+
+.doc-block--agent {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: clamp(18px, 3vw, 34px);
+  align-items: start;
+}
+
+.agent-bot {
+  width: 100%;
+  max-width: 150px;
+}
+
+.agent-bot svg {
+  width: 100%;
+  height: auto;
+}
+
+.agent-body {
   min-width: 0;
 }
 
@@ -1186,8 +1577,15 @@ code {
 /* -------------------------------------------------------------- footer */
 
 .ftr {
+  position: relative;
+  overflow: clip;
   border-top: 1px solid var(--line);
-  padding-block: 32px 20px;
+  padding-block: 44px 20px;
+}
+
+.ftr > .wrap {
+  position: relative;
+  z-index: 1;
 }
 
 .ftr__grid {
@@ -1259,11 +1657,18 @@ code {
 /* --------------------------------------------------------------- legal */
 
 .legal {
+  position: relative;
+  overflow: clip;
   padding-bottom: clamp(40px, 5vw, 64px);
 }
 
+.legal > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
 .legal__head {
-  padding-block: clamp(24px, 3.5vw, 40px) 22px;
+  padding-block: clamp(32px, 4vw, 52px) 22px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -1272,11 +1677,11 @@ code {
   align-items: center;
   gap: 8px;
   font-size: 12.5px;
-  color: var(--fg-3);
+  color: var(--fg-2);
 }
 
 .crumbs a {
-  color: var(--fg-3);
+  color: var(--fg-2);
 }
 
 .crumbs a:hover {
@@ -1297,7 +1702,7 @@ code {
   gap: 4px 20px;
   margin-top: 12px;
   font-size: 12.5px;
-  color: var(--fg-3);
+  color: var(--fg-2);
 }
 
 .legal__meta strong {
@@ -1331,18 +1736,14 @@ code {
 .legal__toc a {
   padding: 5px 0;
   padding-inline-start: 10px;
-  border-inline-start: 1px solid var(--line);
   font-size: 13.5px;
   line-height: 1.5;
-  color: var(--fg-3);
-  transition:
-    color 0.15s ease,
-    border-color 0.15s ease;
+  color: var(--fg-2);
+  transition: color 0.15s ease;
 }
 
 .legal__toc a:hover {
   color: var(--accent);
-  border-color: var(--accent);
 }
 
 .legal__doc {
@@ -1351,11 +1752,9 @@ code {
 }
 
 .legal__intro {
-  padding-inline-start: 14px;
-  border-inline-start: 2px solid var(--accent);
-  font-size: 15.5px;
+  font-size: 17px;
   line-height: 1.9;
-  color: var(--fg-2);
+  color: var(--fg);
 }
 
 .legal__section {
@@ -1394,23 +1793,20 @@ code {
 }
 
 .legal__section ol {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
   margin-top: 8px;
+  padding-inline-start: 22px;
+  list-style: decimal;
 }
 
 .legal__section ol li {
-  display: grid;
-  grid-template-columns: 20px minmax(0, 1fr);
-  gap: 8px;
+  margin-block: 5px;
+  padding-inline-start: 4px;
   font-size: 15px;
   line-height: 1.9;
   color: var(--fg-2);
 }
 
-.legal__ol {
-  padding-top: 3px;
+.legal__section ol li::marker {
   font-family: var(--font-mono);
   font-size: 12px;
   color: var(--fg-3);
@@ -1476,6 +1872,13 @@ code {
     max-width: 62ch;
   }
 
+  .geo--a .geo__shape--code,
+  .geo--b .geo__shape--ring,
+  .geo--c .geo__shape--plus,
+  .geo--legal .geo__shape--triangle {
+    display: none;
+  }
+
   .doc-block--split {
     grid-template-columns: 1fr;
     gap: 14px;
@@ -1530,6 +1933,36 @@ code {
   .terminal {
     max-width: 560px;
   }
+
+  .geo--hero .geo__shape--cube,
+  .geo--hero .geo__shape--plus {
+    display: none;
+  }
+
+  .geo--hero .geo__shape--ring {
+    right: 4%;
+    top: 8px;
+    width: 24px;
+  }
+
+  .geo--hero .geo__shape--triangle {
+    left: 4%;
+    top: 8px;
+    bottom: auto;
+    width: 22px;
+  }
+
+  .geo--hero .geo__shape--code {
+    left: 8%;
+    bottom: 14%;
+    width: 38px;
+  }
+
+  .geo--hero .geo__shape--square {
+    right: 5%;
+    bottom: 8px;
+    width: 24px;
+  }
 }
 
 @media (max-width: 900px) {
@@ -1551,6 +1984,83 @@ code {
 }
 
 @media (max-width: 720px) {
+  .geo--hero .geo__circle--1 {
+    top: -140px;
+    left: -130px;
+    width: 230px;
+    height: 230px;
+  }
+
+  .geo--hero .geo__circle--2 {
+    top: -78px;
+    left: -72px;
+    width: 140px;
+    height: 140px;
+  }
+
+  .geo--hero .geo__circle--3 {
+    right: -130px;
+    bottom: -140px;
+    width: 220px;
+    height: 220px;
+  }
+
+  .geo--hero .geo__circle--4 {
+    right: -70px;
+    bottom: -78px;
+    width: 130px;
+    height: 130px;
+  }
+
+  .geo--a .geo__circle--1,
+  .geo--c .geo__circle--1,
+  .geo--legal .geo__circle--1 {
+    inset-inline-start: -110px;
+    top: -120px;
+    width: 240px;
+    height: 240px;
+  }
+
+  .geo--b .geo__circle--1 {
+    inset-inline-end: -110px;
+    top: -120px;
+    width: 240px;
+    height: 240px;
+  }
+
+  .geo--a .geo__circle--2,
+  .geo--c .geo__circle--2,
+  .geo--legal .geo__circle--2 {
+    inset-inline-end: -42px;
+    bottom: -64px;
+    width: 116px;
+    height: 116px;
+  }
+
+  .geo--b .geo__circle--2 {
+    inset-inline-start: -42px;
+    bottom: -64px;
+    width: 116px;
+    height: 116px;
+  }
+
+  .geo--a .geo__shape--triangle,
+  .geo--b .geo__shape--cube,
+  .geo--c .geo__shape--square,
+  .geo--legal .geo__shape--cube {
+    top: 9px;
+    width: 24px;
+  }
+
+  .doc-block--agent {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .agent-bot {
+    max-width: 96px;
+  }
+
   .tool-columns {
     grid-template-columns: 1fr;
   }
@@ -1591,6 +2101,12 @@ code {
 
   .brand__ver {
     display: none;
+  }
+
+  .hero__logo {
+    width: 96px;
+    height: 96px;
+    margin-bottom: 12px;
   }
 
   /* Keep the accessible name for the icon-only download button. */

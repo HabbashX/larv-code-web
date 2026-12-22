@@ -30,7 +30,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <SectionLayout id="install" :title="c.install.title" :sub="c.install.sub">
+  <SectionLayout id="install" :title="c.install.title" :sub="c.install.sub" decor="b">
     <div id="download" class="install__download">
       <div class="install__primary">
         <div class="install__cta">

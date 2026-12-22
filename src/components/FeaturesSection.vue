@@ -8,7 +8,7 @@ const c = content
 </script>
 
 <template>
-  <SectionLayout id="features" :title="c.features.title" :sub="c.features.sub">
+  <SectionLayout id="features" :title="c.features.title" :sub="c.features.sub" decor="a">
     <dl class="spec-list">
       <div v-for="item in c.features.items" :key="item.title" class="spec-list__row">
         <dt>{{ item.title }}</dt>

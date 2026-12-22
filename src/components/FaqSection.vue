@@ -16,7 +16,7 @@ function toggle(i: number): void {
 </script>
 
 <template>
-  <SectionLayout id="faq" :title="c.faq.title">
+  <SectionLayout id="faq" :title="c.faq.title" decor="a">
     <div class="faq">
       <div v-for="(item, i) in c.faq.items" :key="i" class="faq__item" :class="{ 'is-open': open === i }">
         <h3>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
+import GeoDecor from '@/components/GeoDecor.vue'
 import RichText from '@/components/RichText.vue'
 import { LEGAL } from '@/content/legal'
 import { content, lang } from '@/i18n'
@@ -13,6 +14,7 @@ const docData = computed(() => LEGAL[lang.value][props.doc])
 
 <template>
   <div class="legal">
+    <GeoDecor variant="legal" />
     <div class="wrap">
       <header class="legal__head">
         <nav class="crumbs" :aria-label="c.ui.breadcrumb">
@@ -51,8 +53,7 @@ const docData = computed(() => LEGAL[lang.value][props.doc])
               </ul>
               <ol v-else>
                 <li v-for="(item, j) in block.items" :key="j">
-                  <span class="legal__ol">{{ j + 1 }}.</span>
-                  <span><RichText :text="item" /></span>
+                  <RichText :text="item" />
                 </li>
               </ol>
             </template>

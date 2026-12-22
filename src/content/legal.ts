@@ -34,7 +34,7 @@ const PRIVACY_EN: LegalDoc = {
   title: 'Privacy Policy',
   lastUpdated: '2026-12-20',
   intro:
-    'Larv Code (`com.larv.ide`) is a free Android IDE built for students in Gaza. This policy explains what the app does with your data. The short version: **no account, no tracking, no developer server — the developer collects nothing.**',
+    'Larv Code (`com.larv.ide`) is a free Android IDE built for students in Gaza. This policy explains what the app does with your data. In short: **no account, no tracking, no developer server. The developer collects nothing.**',
   sections: [
     {
       id: 'stays-on-your-phone',
@@ -65,10 +65,10 @@ const PRIVACY_EN: LegalDoc = {
         {
           kind: 'ol',
           items: [
-            '**AI agent** — when you send a message, the conversation (including the code context the agent attaches, tool results such as file contents or command output, the project memory and your `.larvrules`) is sent **directly to the AI provider you configured** — for example OpenAI, Groq, Anthropic, Google Gemini, a local Ollama server, or any custom endpoint. That provider handles the data under its own privacy policy. With a local Ollama server, data stays on your device.',
-            '**MCP servers** — tools from servers you added are called with the arguments the agent chooses, and their results return to the agent. Those servers are third parties you selected; their policies apply.',
-            '**Downloads** — the Linux environment, compilers and packages are downloaded from public sources over your network connection.',
-            '**API Client** — requests are sent to the URLs you type (including localhost) with the headers and body you enter.',
+            '**AI agent:** when you send a message, the conversation (including the code context the agent attaches, tool results such as file contents or command output, the project memory and your `.larvrules`) is sent **directly to the AI provider you configured:** for example OpenAI, Groq, Anthropic, Google Gemini, a local Ollama server, or any custom endpoint. That provider handles the data under its own privacy policy. With a local Ollama server, data stays on your device.',
+            '**MCP servers:** tools from servers you added are called with the arguments the agent chooses, and their results return to the agent. Those servers are third parties you selected; their policies apply.',
+            '**Downloads:** the Linux environment, compilers and packages are downloaded from public sources over your network connection.',
+            '**API Client:** requests are sent to the URLs you type (including localhost) with the headers and body you enter.',
           ],
         },
         {
@@ -85,12 +85,12 @@ const PRIVACY_EN: LegalDoc = {
         {
           kind: 'ul',
           items: [
-            '**Internet / network state** — AI agent, downloads, API Client, package installation, SQL Server connections.',
-            '**Notifications** — background agent/terminal/download updates and agent approval requests.',
-            '**All files access** — reading and writing your projects wherever you keep them on the phone (the core job of an IDE). Optional: without it the app still works inside its own folders.',
-            '**Battery optimisation opt-in** — keeps long agent runs or terminals alive when the screen is off. Optional.',
-            '**Foreground service** — shows the ongoing notification while a background agent, terminal or download is active.',
-            '**Termux** `RUN_COMMAND` — only if you explicitly choose to run commands through an installed Termux app.',
+            '**Internet / network state:** AI agent, downloads, API Client, package installation, SQL Server connections.',
+            '**Notifications:** background agent/terminal/download updates and agent approval requests.',
+            '**All files access:** reading and writing your projects wherever you keep them on the phone (the core job of an IDE). Optional: without it the app still works inside its own folders.',
+            '**Battery optimisation opt-in:** keeps long agent runs or terminals alive when the screen is off. Optional.',
+            '**Foreground service:** shows the ongoing notification while a background agent, terminal or download is active.',
+            '**Termux** `RUN_COMMAND`: only if you explicitly choose to run commands through an installed Termux app.',
           ],
         },
       ],
@@ -103,10 +103,10 @@ const PRIVACY_EN: LegalDoc = {
         {
           kind: 'ul',
           items: [
-            '**Cloud backup** — Android’s system backup may copy settings and sessions to your own Google account if backup is enabled on your phone. API keys, MCP server definitions and API client history are excluded.',
-            '**Deletion** — uninstalling the app or clearing its data removes everything it stored on the device. Inside the app you can delete chat sessions, edit or clear project memory, and remove MCP servers and API client history at any time.',
-            '**Children** — the app is not directed to children under 13; the developer collects no personal data from anyone. Students under 18 should use the AI agent with the knowledge of a parent, guardian or teacher.',
-            '**Security** — messages to AI providers and MCP servers are encrypted in transit by HTTPS when the provider supports it. Requests to local or plain-HTTP endpoints travel unencrypted, as with any HTTP client.',
+            '**Cloud backup:** Android’s system backup may copy settings and sessions to your own Google account if backup is enabled on your phone. API keys, MCP server definitions and API client history are excluded.',
+            '**Deletion:** uninstalling the app or clearing its data removes everything it stored on the device. Inside the app you can delete chat sessions, edit or clear project memory, and remove MCP servers and API client history at any time.',
+            '**Children:** the app is not directed to children under 13; the developer collects no personal data from anyone. Students under 18 should use the AI agent with the knowledge of a parent, guardian or teacher.',
+            '**Security:** messages to AI providers and MCP servers are encrypted in transit by HTTPS when the provider supports it. Requests to local or plain-HTTP endpoints travel unencrypted, as with any HTTP client.',
           ],
         },
       ],
@@ -123,7 +123,7 @@ const PRIVACY_EN: LegalDoc = {
       ],
     },
   ],
-  note: 'This page mirrors the legal text shown inside the app (About → App → Privacy Policy). The in-app text is authoritative.',
+  note: 'This page presents the legal terms shown inside the app (About → App → Privacy Policy). The in-app text is authoritative.',
 }
 
 const PRIVACY_AR: LegalDoc = {
@@ -131,7 +131,7 @@ const PRIVACY_AR: LegalDoc = {
   title: 'سياسة الخصوصية',
   lastUpdated: '2026-12-20',
   intro:
-    'Larv Code (`com.larv.ide`) بيئة تطوير أندرويد مجانية بُنيت لطلاب غزة. توضّح هذه السياسة ما يفعله التطبيق ببياناتك. باختصار: **لا حساب، ولا تتبّع، ولا خادم للمطوّر — المطوّر لا يجمع شيئاً.**',
+    'Larv Code (`com.larv.ide`) بيئة تطوير أندرويد مجانية بُنيت لطلاب غزة. توضّح هذه السياسة ما يفعله التطبيق ببياناتك. باختصار: **لا حساب، ولا تتبّع، ولا خادم للمطوّر. المطوّر لا يجمع شيئاً.**',
   sections: [
     {
       id: 'stays-on-your-phone',
@@ -162,10 +162,10 @@ const PRIVACY_AR: LegalDoc = {
         {
           kind: 'ol',
           items: [
-            '**وكيل الذكاء الاصطناعي** — عند إرسال رسالة، تُرسَل المحادثة (بما فيها سياق الكود الذي يرفقه الوكيل، ونتائج الأدوات مثل محتويات الملفات أو مخرجات الأوامر، وذاكرة المشروع و`.larvrules`) **مباشرة إلى مزوّد الذكاء الاصطناعي الذي أعددته** — مثل OpenAI أو Groq أو Anthropic أو Google Gemini أو خادم Ollama محلي أو أي نقطة نهاية مخصّصة. ويتعامل ذلك المزوّد مع البيانات وفق سياسته الخاصة. مع خادم Ollama محلي، تبقى البيانات على جهازك.',
-            '**خوادم MCP** — تُستدعى أدوات الخوادم التي أضفتها بالوسائط التي يختارها الوكيل، وتعود نتائجها إلى الوكيل. تلك الخوادم أطراف ثالثة اخترتها أنت، وتنطبق سياساتها.',
-            '**التنزيلات** — تُنزَّل بيئة لينكس والمُصرِّفات والحزم من مصادر عامة عبر اتصالك بالشبكة.',
-            '**عميل API** — تُرسَل الطلبات إلى العناوين التي تكتبها (بما فيها localhost) بالترويسات والجسم التي تدخلها.',
+            '**وكيل الذكاء الاصطناعي:** عند إرسال رسالة، تُرسَل المحادثة (بما فيها سياق الكود الذي يرفقه الوكيل، ونتائج الأدوات مثل محتويات الملفات أو مخرجات الأوامر، وذاكرة المشروع و`.larvrules`) **مباشرة إلى مزوّد الذكاء الاصطناعي الذي أعددته:** مثل OpenAI أو Groq أو Anthropic أو Google Gemini أو خادم Ollama محلي أو أي نقطة نهاية مخصّصة. ويتعامل ذلك المزوّد مع البيانات وفق سياسته الخاصة. مع خادم Ollama محلي، تبقى البيانات على جهازك.',
+            '**خوادم MCP:** تُستدعى أدوات الخوادم التي أضفتها بالوسائط التي يختارها الوكيل، وتعود نتائجها إلى الوكيل. تلك الخوادم أطراف ثالثة اخترتها أنت، وتنطبق سياساتها.',
+            '**التنزيلات:** تُنزَّل بيئة لينكس والمُصرِّفات والحزم من مصادر عامة عبر اتصالك بالشبكة.',
+            '**عميل API:** تُرسَل الطلبات إلى العناوين التي تكتبها (بما فيها localhost) بالترويسات والجسم التي تدخلها.',
           ],
         },
         {
@@ -182,12 +182,12 @@ const PRIVACY_AR: LegalDoc = {
         {
           kind: 'ul',
           items: [
-            '**الإنترنت / حالة الشبكة** — وكيل الذكاء الاصطناعي، والتنزيلات، وعميل API، وتثبيت الحزم، واتصالات SQL Server.',
-            '**الإشعارات** — تحديثات الوكيل والطرفية والتنزيل في الخلفية، وطلبات موافقة الوكيل.',
-            '**الوصول إلى كل الملفات** — قراءة مشاريعك وكتابتها حيث تحفظها على الهاتف (وهو جوهر عمل بيئة التطوير). اختياري: بدونه يظل التطبيق يعمل داخل مجلداته.',
-            '**تفعيل تحسين البطارية (اختياري)** — يُبقي تشغيلات الوكيل أو الطرفية الطويلة حيّة عند إطفاء الشاشة. اختياري.',
-            '**خدمة أمامية** — تعرض الإشعار المستمر أثناء نشاط وكيل أو طرفية أو تنزيل في الخلفية.',
-            '**Termux** `RUN_COMMAND` — فقط إذا اخترت صراحة تشغيل الأوامر عبر تطبيق Termux مثبّت.',
+            '**الإنترنت / حالة الشبكة:** وكيل الذكاء الاصطناعي، والتنزيلات، وعميل API، وتثبيت الحزم، واتصالات SQL Server.',
+            '**الإشعارات:** تحديثات الوكيل والطرفية والتنزيل في الخلفية، وطلبات موافقة الوكيل.',
+            '**الوصول إلى كل الملفات:** قراءة مشاريعك وكتابتها حيث تحفظها على الهاتف (وهو جوهر عمل بيئة التطوير). اختياري: بدونه يظل التطبيق يعمل داخل مجلداته.',
+            '**تفعيل تحسين البطارية (اختياري):** يُبقي تشغيلات الوكيل أو الطرفية الطويلة حيّة عند إطفاء الشاشة. اختياري.',
+            '**خدمة أمامية:** تعرض الإشعار المستمر أثناء نشاط وكيل أو طرفية أو تنزيل في الخلفية.',
+            '**Termux** `RUN_COMMAND`: فقط إذا اخترت صراحة تشغيل الأوامر عبر تطبيق Termux مثبّت.',
           ],
         },
       ],
@@ -200,10 +200,10 @@ const PRIVACY_AR: LegalDoc = {
         {
           kind: 'ul',
           items: [
-            '**النسخ الاحتياطي السحابي** — قد ينسخ النسخ الاحتياطي النظامي في أندرويد الإعدادات والجلسات إلى حساب Google الخاص بك إن كان النسخ الاحتياطي مفعّلاً على هاتفك. مفاتيح API وتعريفات خوادم MCP وسجل عميل API مستثناة.',
-            '**الحذف** — إلغاء تثبيت التطبيق أو مسح بياناته يزيل كل ما خزّنه على الجهاز. وداخل التطبيق يمكنك حذف جلسات المحادثة، وتحرير ذاكرة المشروع أو مسحها، وإزالة خوادم MCP وسجل عميل API في أي وقت.',
-            '**الأطفال** — التطبيق غير موجّه للأطفال دون 13 عاماً؛ والمطوّر لا يجمع بيانات شخصية من أي أحد. على الطلاب دون 18 استخدام وكيل الذكاء الاصطناعي بعلم أحد الوالدين أو الوصي أو المعلّم.',
-            '**الأمان** — رسائل مزوّدي الذكاء الاصطناعي وخوادم MCP مشفّرة أثناء النقل عبر HTTPS عندما يدعم المزوّد ذلك. الطلبات إلى نقاط نهاية محلية أو HTTP صريحة تمرّ غير مشفّرة، كما مع أي عميل HTTP.',
+            '**النسخ الاحتياطي السحابي:** قد ينسخ النسخ الاحتياطي النظامي في أندرويد الإعدادات والجلسات إلى حساب Google الخاص بك إن كان النسخ الاحتياطي مفعّلاً على هاتفك. مفاتيح API وتعريفات خوادم MCP وسجل عميل API مستثناة.',
+            '**الحذف:** إلغاء تثبيت التطبيق أو مسح بياناته يزيل كل ما خزّنه على الجهاز. وداخل التطبيق يمكنك حذف جلسات المحادثة، وتحرير ذاكرة المشروع أو مسحها، وإزالة خوادم MCP وسجل عميل API في أي وقت.',
+            '**الأطفال:** التطبيق غير موجّه للأطفال دون 13 عاماً؛ والمطوّر لا يجمع بيانات شخصية من أي أحد. على الطلاب دون 18 استخدام وكيل الذكاء الاصطناعي بعلم أحد الوالدين أو الوصي أو المعلّم.',
+            '**الأمان:** رسائل مزوّدي الذكاء الاصطناعي وخوادم MCP مشفّرة أثناء النقل عبر HTTPS عندما يدعم المزوّد ذلك. الطلبات إلى نقاط نهاية محلية أو HTTP صريحة تمرّ غير مشفّرة، كما مع أي عميل HTTP.',
           ],
         },
       ],
@@ -220,7 +220,7 @@ const PRIVACY_AR: LegalDoc = {
       ],
     },
   ],
-  note: 'هذه الصفحة مطابقة للنص القانوني المعروض داخل التطبيق (حول ← التطبيق ← سياسة الخصوصية). نص التطبيق هو المرجع.',
+  note: 'تعرض هذه الصفحة الشروط القانونية المعروضة داخل التطبيق (حول ← التطبيق ← سياسة الخصوصية). نص التطبيق هو المرجع.',
 }
 
 const TERMS_EN: LegalDoc = {
@@ -245,7 +245,7 @@ const TERMS_EN: LegalDoc = {
       blocks: [
         {
           kind: 'p',
-          text: 'Larv Code is a complete coding environment for Android: an editor, a compiler and run pipeline, a Linux environment, a terminal, a SQL workbench and an AI coding agent. It was built with one mission: students in Gaza should be able to learn and ship real software with nothing but a phone.',
+          text: 'Larv Code is a coding environment for Android: an editor, a compile-and-run pipeline, a Linux environment, a terminal, a SQL workbench and an AI coding agent. It is built for students in Gaza who have a phone but no computer.',
         },
         {
           kind: 'p',
@@ -263,11 +263,11 @@ const TERMS_EN: LegalDoc = {
         },
         {
           kind: 'p',
-          text: 'You alone are responsible for how you use the code Larv Code helps you produce — including for school, university and work assignments. Check your institution’s rules about AI assistance before submitting AI-assisted work.',
+          text: 'You alone are responsible for how you use the code Larv Code helps you produce, including for school, university and work assignments. Check your institution’s rules about AI assistance before submitting AI-assisted work.',
         },
         {
           kind: 'p',
-          text: 'Larv Code is not your teacher: use the agent to learn (ask it to explain), not to skip learning.',
+          text: 'Use the agent as a learning aid: ask it to explain code instead of submitting output you do not understand.',
         },
       ],
     },
@@ -297,7 +297,7 @@ const TERMS_EN: LegalDoc = {
       blocks: [
         {
           kind: 'p',
-          text: 'Larv Code is provided "as is", without warranty of any kind. It may misbehave, lose data in crashes, or produce code that does not work — that is why the app keeps undo snapshots and session history, and why you should keep backups of work that matters. The developer is not liable for any loss (including loss of files or grades) arising from using the app. Features may change or disappear in future versions.',
+          text: 'Larv Code is provided "as is", without warranty of any kind. It may misbehave, lose data in crashes, or produce code that does not work. The app keeps undo snapshots and session history, and you should keep backups of work that matters. The developer is not liable for any loss (including loss of files or grades) arising from using the app. Features may change or disappear in future versions.',
         },
       ],
     },
@@ -311,12 +311,12 @@ const TERMS_EN: LegalDoc = {
         },
         {
           kind: 'p',
-          text: 'Found a bug, have a question or a suggestion? Contact the developer directly on WhatsApp or by call: **+972 56 716 2449**.',
+          text: 'Found a bug, have a question or a suggestion? Contact the developer on WhatsApp or by phone: **+972 56 716 2449**.',
         },
       ],
     },
   ],
-  note: 'This page mirrors the legal text shown inside the app (About → App → Terms & Conditions). The in-app text is authoritative.',
+  note: 'This page presents the legal terms shown inside the app (About → App → Terms & Conditions). The in-app text is authoritative.',
 }
 
 const TERMS_AR: LegalDoc = {
@@ -341,7 +341,7 @@ const TERMS_AR: LegalDoc = {
       blocks: [
         {
           kind: 'p',
-          text: 'Larv Code بيئة برمجة كاملة للأندرويد: محرر، وخط تصريف وتشغيل، وبيئة لينكس، وطرفية، ومساحة عمل SQL، ووكيل برمجة بالذكاء الاصطناعي. بُنيت بمهمة واحدة: أن يستطيع طلاب غزة تعلّم البرمجة وإطلاق برمجيات حقيقية بهاتف فقط.',
+          text: 'Larv Code بيئة برمجة للأندرويد: محرر، وخط تصريف وتشغيل، وبيئة لينكس، وطرفية، ومساحة عمل SQL، ووكيل برمجة بالذكاء الاصطناعي. بُنيت لطلاب غزة الذين يملكون هاتفاً ولا يملكون حاسوباً.',
         },
         {
           kind: 'p',
@@ -359,11 +359,11 @@ const TERMS_AR: LegalDoc = {
         },
         {
           kind: 'p',
-          text: 'أنت وحدك مسؤول عن طريقة استخدامك للكود الذي يساعدك Larv Code في إنتاجه — بما في ذلك الواجبات المدرسية والجامعية والعملية. تحقّق من قواعد مؤسستك بشأن المساعدة بالذكاء الاصطناعي قبل تسليم أي عمل مساعد.',
+          text: 'أنت وحدك مسؤول عن طريقة استخدامك للكود الذي يساعدك Larv Code في إنتاجه، بما في ذلك الواجبات المدرسية والجامعية والعملية. تحقّق من قواعد مؤسستك بشأن المساعدة بالذكاء الاصطناعي قبل تسليم أي عمل مساعد.',
         },
         {
           kind: 'p',
-          text: 'Larv Code ليس معلّمك: استخدم الوكيل للتعلّم (اطلب منه الشرح)، لا لتجاوز التعلّم.',
+          text: 'استخدم الوكيل كأداة تعلّم: اطلب منه شرح الكود بدل تسليم مخرجات لا تفهمها.',
         },
       ],
     },
@@ -393,7 +393,7 @@ const TERMS_AR: LegalDoc = {
       blocks: [
         {
           kind: 'p',
-          text: 'يُقدَّم Larv Code «كما هو»، دون أي ضمان من أي نوع. قد يُخطئ، أو يفقد بيانات عند الانهيار، أو ينتج كوداً لا يعمل — ولهذا يحتفظ التطبيق بلقطات تراجع وسجل جلسات، ولهذا ينبغي أن تحتفظ بنسخ احتياطية من العمل المهم. المطوّر غير مسؤول عن أي خسارة (بما فيها فقدان الملفات أو الدرجات) تنشأ عن استخدام التطبيق. وقد تتغيّر الميزات أو تختفي في إصدارات مستقبلية.',
+          text: 'يُقدَّم Larv Code «كما هو»، دون أي ضمان من أي نوع. قد يُخطئ، أو يفقد بيانات عند الانهيار، أو ينتج كوداً لا يعمل. يحتفظ التطبيق بلقطات تراجع وسجل جلسات، وينبغي أن تحتفظ بنسخ احتياطية من العمل المهم. المطوّر غير مسؤول عن أي خسارة (بما فيها فقدان الملفات أو الدرجات) تنشأ عن استخدام التطبيق. وقد تتغيّر الميزات أو تختفي في إصدارات مستقبلية.',
         },
       ],
     },
@@ -407,12 +407,12 @@ const TERMS_AR: LegalDoc = {
         },
         {
           kind: 'p',
-          text: 'وجدت خطأً، أو لديك سؤال أو اقتراح؟ تواصل مع المطوّر مباشرة على واتساب أو بالاتصال: **\u2066+972 56 716 2449\u2069**.',
+          text: 'وجدت خطأً، أو لديك سؤال أو اقتراح؟ تواصل مع المطوّر على واتساب أو بالاتصال: **\u2066+972 56 716 2449\u2069**.',
         },
       ],
     },
   ],
-  note: 'هذه الصفحة مطابقة للنص القانوني المعروض داخل التطبيق (حول ← التطبيق ← الشروط والأحكام). نص التطبيق هو المرجع.',
+  note: 'تعرض هذه الصفحة الشروط القانونية المعروضة داخل التطبيق (حول ← التطبيق ← الشروط والأحكام). نص التطبيق هو المرجع.',
 }
 
 export const LEGAL: Record<Lang, Record<'privacy' | 'terms', LegalDoc>> = {

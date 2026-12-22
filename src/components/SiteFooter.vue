@@ -5,6 +5,7 @@ import { CONTACT, RELEASE } from '@/config/site'
 import { content } from '@/i18n'
 
 import BrandLogo from './BrandLogo.vue'
+import GeoDecor from './GeoDecor.vue'
 
 defineProps<{ root: string }>()
 
@@ -14,6 +15,7 @@ const year = computed(() => new Date().getFullYear())
 
 <template>
   <footer class="ftr">
+    <GeoDecor variant="footer" />
     <div class="wrap">
       <div class="ftr__grid">
         <div class="ftr__brand">

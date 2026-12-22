@@ -8,7 +8,7 @@ const c = content
 </script>
 
 <template>
-  <SectionLayout id="showcase" :title="c.showcase.title" :sub="c.showcase.sub">
+  <SectionLayout id="showcase" :title="c.showcase.title" :sub="c.showcase.sub" decor="b">
     <ol class="surface-list">
       <li v-for="item in c.showcase.items" :key="item.name" class="surface">
         <div class="surface__head">

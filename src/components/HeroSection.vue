@@ -4,6 +4,8 @@ import { computed } from 'vue'
 import { hasApkUrl, RELEASE } from '@/config/site'
 import { content } from '@/i18n'
 
+import BrandLogo from './BrandLogo.vue'
+import GeoDecor from './GeoDecor.vue'
 import Icon from './Icon.vue'
 
 const c = content
@@ -14,8 +16,10 @@ const apkAttrs = computed(() => (hasApkUrl() ? { download: '' } : {}))
 
 <template>
   <section class="hero" id="top">
+    <GeoDecor variant="hero" />
     <div class="wrap hero__grid">
       <div class="hero__copy">
+        <BrandLogo class="hero__logo" :size="132" />
         <h1 class="hero__title">{{ c.hero.title }}</h1>
         <p class="hero__sub">{{ c.hero.sub }}</p>
 

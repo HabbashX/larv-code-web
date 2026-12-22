@@ -7,7 +7,7 @@ const c = content
 </script>
 
 <template>
-  <SectionLayout id="performance" :title="c.performance.title" :sub="c.performance.sub">
+  <SectionLayout id="performance" :title="c.performance.title" :sub="c.performance.sub" decor="b">
     <ul class="principle-list">
       <li v-for="item in c.performance.principles" :key="item.t" class="principle">
         <h3>{{ item.t }}</h3>

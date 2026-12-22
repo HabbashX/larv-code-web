@@ -1,9 +1,20 @@
 <script setup lang="ts">
-defineProps<{ id: string; title: string; sub?: string }>()
+import GeoDecor from './GeoDecor.vue'
+
+withDefaults(
+  defineProps<{
+    id: string
+    title: string
+    sub?: string
+    decor?: 'a' | 'b' | 'c'
+  }>(),
+  { decor: 'a' },
+)
 </script>
 
 <template>
   <section :id="id" class="sec" :aria-labelledby="`${id}-title`">
+    <GeoDecor :variant="decor" />
     <div class="wrap sec__grid">
       <header class="sec__head">
         <h2 :id="`${id}-title`" class="h2">{{ title }}</h2>
