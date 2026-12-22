@@ -816,7 +816,7 @@ code {
 
 .hero__facts {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px 14px;
   margin-top: 26px;
   padding-top: 18px;

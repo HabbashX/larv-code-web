@@ -38,6 +38,7 @@ export interface SiteContent {
     skip: string
     download: string
     downloadShort: string
+    downloads: string
     breadcrumb: string
     lastUpdated: string
     onThisPage: string
@@ -210,6 +211,7 @@ const AR: SiteContent = {
     skip: 'تجاوز إلى المحتوى',
     download: 'تحميل APK',
     downloadShort: 'تحميل',
+    downloads: 'مرات التحميل',
     breadcrumb: 'مسار الصفحة',
     lastUpdated: 'آخر تحديث',
     onThisPage: 'في هذه الصفحة',
@@ -594,6 +596,7 @@ const EN: SiteContent = {
     skip: 'Skip to content',
     download: 'Download APK',
     downloadShort: 'Download',
+    downloads: 'Downloads',
     breadcrumb: 'Breadcrumb',
     lastUpdated: 'Last updated',
     onThisPage: 'On this page',

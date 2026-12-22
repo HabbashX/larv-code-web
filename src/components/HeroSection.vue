@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
+import { useDownloads } from '@/composables/useDownloads'
 import { hasApkUrl, RELEASE } from '@/config/site'
 import { content } from '@/i18n'
 
@@ -9,9 +10,22 @@ import GeoDecor from './GeoDecor.vue'
 import Icon from './Icon.vue'
 
 const c = content
+const downloads = useDownloads()
 
 const apkHref = computed(() => (hasApkUrl() ? RELEASE.apkUrl : '#install'))
 const apkAttrs = computed(() => (hasApkUrl() ? { download: '' } : {}))
+
+/** All-time APK downloads from GitHub Releases, shown only once known. */
+const heroFacts = computed(() => {
+  const facts = [...c.value.hero.facts]
+  if (downloads.value !== null) {
+    facts.unshift({
+      k: c.value.ui.downloads,
+      v: downloads.value.toLocaleString('en-US'),
+    })
+  }
+  return facts
+})
 </script>
 
 <template>
@@ -32,7 +46,7 @@ const apkAttrs = computed(() => (hasApkUrl() ? { download: '' } : {}))
         </div>
 
         <dl class="hero__facts">
-          <div v-for="fact in c.hero.facts" :key="fact.k" class="hero__fact">
+          <div v-for="fact in heroFacts" :key="fact.k" class="hero__fact">
             <dt>{{ fact.k }}</dt>
             <dd>{{ fact.v }}</dd>
           </div>

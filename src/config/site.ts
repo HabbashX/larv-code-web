@@ -13,6 +13,11 @@ export const SITE = {
   siteUrl: 'https://habbashx.github.io/larv-code-web',
 }
 
+/** GitHub repo that publishes the APK releases (source of download counts). */
+export const RELEASES_REPO = 'HabbashX/larv-code-web'
+/** Public releases endpoint; download_count per asset gives the all-time total. */
+export const RELEASES_API = `https://api.github.com/repos/${RELEASES_REPO}/releases?per_page=100`
+
 export const RELEASE = {
   version: '1.1.1',
   versionCode: 3,
