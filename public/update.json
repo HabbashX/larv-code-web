@@ -1,10 +1,10 @@
 {
   "name": "Larv Code",
   "packageName": "com.larv.ide",
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.1/LarvCode-v1.1.1.apk",
-  "sha256": "fccd3b3aaa1d8d42d5bfaaeb128d8a605c083a1f1884c2f25dd759ce098f5c60",
-  "sizeBytes": 16587265,
-  "notes": "- Security: credentials encrypted with Android Keystore, database and archive hardening, complete credential deletion\n- SQL Server TLS certificate validation on by default (self-signed opt-in per connection)\n- Agent streaming, Plan/Build modes, task list, memory, MCP tools, background runs\n- Terminal, SQL Server, API Client, git, Privacy Policy, in-app updates"
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.2/LarvCode-v1.1.2.apk",
+  "sha256": "f773721d2527a0f09e5abd38bd904a06f3b62219082ccbc713fb53559eff274e",
+  "sizeBytes": 16656504,
+  "notes": "- Git panel: stage/commit, branches, merge with conflict resolution, history, remotes, clone\n- GitHub connection: personal access token, repo list, create repository, push\n- Agent: multi-profile connections, friendly errors, retry, completion summary with undo\n- Faster streaming, smoother lists, fixed Help/Terms crash\n- One anonymous install count (can be turned off in Settings - Privacy)"
 }

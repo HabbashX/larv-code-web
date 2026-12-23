@@ -239,10 +239,10 @@ const AR: SiteContent = {
   hero: {
     title: 'اكتب الكود وصرّفه وشغّله على هاتفك',
     sub: 'Larv Code بيئة تطوير أندرويد مجانية لطلاب غزة الذين يملكون هاتفاً ولا يملكون حاسوباً: محرر Monaco، وسلاسل أدوات لينكس عبر Termux وproot، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — في تطبيق واحد.',
-    ctaPrimary: 'تحميل APK — الإصدار 1.1.1',
+    ctaPrimary: 'تحميل APK — الإصدار 1.1.2',
     ctaSecondary: 'استعرض المزايا',
     facts: [
-      { k: 'الإصدار', v: '1.1.1' },
+      { k: 'الإصدار', v: '1.1.2' },
       { k: 'الحجم', v: '‎15.8 MB تقريباً' },
       { k: 'أندرويد', v: '7.0 فأحدث' },
       { k: 'المعمارية', v: 'arm64 لتشغيل الكود' },
@@ -520,7 +520,7 @@ const AR: SiteContent = {
     cta: 'تحميل APK — مجاناً',
     price: 'مجاني، بلا حساب',
     meta: [
-      { label: 'الإصدار', value: '1.1.1 (versionCode 3)' },
+      { label: 'الإصدار', value: '1.1.2 (versionCode 4)' },
       { label: 'الحجم', value: '‎15.8 MB تقريباً' },
       { label: 'أدنى أندرويد', value: '7.0 (API 24)' },
       { label: 'المعمارية', value: 'arm64 مطلوب لتشغيل الكود؛ الهواتف الأخرى تحصل على وضع المحرر فقط' },
@@ -624,10 +624,10 @@ const EN: SiteContent = {
   hero: {
     title: 'Write, compile and run code on your phone.',
     sub: 'Larv Code is a free Android IDE for students in Gaza who have a phone and no laptop: a Monaco editor, Linux toolchains via Termux and proot, a VT100 terminal, SQL workbench, API client and an AI coding agent — in one app.',
-    ctaPrimary: 'Download APK — version 1.1.1',
+    ctaPrimary: 'Download APK — version 1.1.2',
     ctaSecondary: 'Browse features',
     facts: [
-      { k: 'Version', v: '1.1.1' },
+      { k: 'Version', v: '1.1.2' },
       { k: 'Size', v: '≈15.8 MB' },
       { k: 'Android', v: '7.0 or newer' },
       { k: 'Architecture', v: 'arm64 to run code' },
@@ -905,7 +905,7 @@ const EN: SiteContent = {
     cta: 'Download APK — free',
     price: 'Free, no account',
     meta: [
-      { label: 'Version', value: '1.1.1 (versionCode 3)' },
+      { label: 'Version', value: '1.1.2 (versionCode 4)' },
       { label: 'Size', value: '≈15.8 MB' },
       { label: 'Min Android', value: '7.0 (API 24)' },
       { label: 'Architecture', value: 'arm64 required to run code; other phones get editor-only mode' },
