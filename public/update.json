@@ -1,10 +1,10 @@
 {
   "name": "Larv Code",
   "packageName": "com.larv.ide",
-  "versionCode": 5,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.3/LarvCode-v1.1.3.apk",
-  "sha256": "12cf6f6d6916b36007ff4150dceb3c4a9edaa22d7c8639552b621aa5b4c9bc40",
-  "sizeBytes": 16664764,
-  "notes": "- Run follows config.larvey automatically: detects project language and entry file\n- PHP projects: automatically starts the built-in PHP server and opens Preview\n- Missing runtimes install on demand\n- Syntax highlighting for C/C++ and more languages\n- Fixed launch crash and file-tree icon crash on some phones\n- One anonymous install count (can be turned off in Settings - Privacy)"
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.2/LarvCode-v1.1.2.apk",
+  "sha256": "f773721d2527a0f09e5abd38bd904a06f3b62219082ccbc713fb53559eff274e",
+  "sizeBytes": 16656504,
+  "notes": "- Git panel: stage/commit, branches, merge with conflict resolution, history, remotes, clone\n- GitHub connection: personal access token, repo list, create repository, push\n- Agent: multi-profile connections, friendly errors, retry, completion summary with undo\n- Faster streaming, smoother lists, fixed Help/Terms crash\n- One anonymous install count (can be turned off in Settings - Privacy)"
 }
