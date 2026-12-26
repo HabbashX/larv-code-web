@@ -1,10 +1,10 @@
 {
   "name": "Larv Code",
   "packageName": "com.larv.ide",
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.2/LarvCode-v1.1.2.apk",
-  "sha256": "f773721d2527a0f09e5abd38bd904a06f3b62219082ccbc713fb53559eff274e",
-  "sizeBytes": 16656504,
-  "notes": "- Git panel: stage/commit, branches, merge with conflict resolution, history, remotes, clone\n- GitHub connection: personal access token, repo list, create repository, push\n- Agent: multi-profile connections, friendly errors, retry, completion summary with undo\n- Faster streaming, smoother lists, fixed Help/Terms crash\n- One anonymous install count (can be turned off in Settings - Privacy)"
+  "versionCode": 7,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.3/LarvCode-v1.1.3.apk",
+  "sha256": "186ea8f31347e08c8070b9b4bccbee0b7140e1e88ceb92bed1b10bdbd17d7f1e",
+  "sizeBytes": 16673868,
+  "notes": "- Agent: no step limit, ask_user questions with options/Skip, queued messages while running, /models switcher\n- Auto-run from config.larvey: detects language and entry file; PHP projects start the built-in PHP server and open Preview\n- Missing runtimes install on demand with progress in the status bar\n- Expanded Monaco syntax highlighting: C/C++, Kotlin, TypeScript, Go, Rust, PHP, Ruby, Lua, Dart, Swift, Scala and more\n- Fixed C/C++ run permission denied, language-server status crash, and file-tree icon crashes\n- Version 1.1.3 (versionCode 7); updates in place and keeps settings, files, keys and installed runtimes"
 }

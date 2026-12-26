@@ -239,11 +239,11 @@ const AR: SiteContent = {
   hero: {
     title: 'اكتب الكود وصرّفه وشغّله على هاتفك',
     sub: 'Larv Code بيئة تطوير أندرويد مجانية لطلاب غزة الذين يملكون هاتفاً ولا يملكون حاسوباً: محرر Monaco، وسلاسل أدوات لينكس عبر Termux وproot، وطرفية VT100، ومساحة عمل SQL، وعميل API، ووكيل ذكاء اصطناعي — في تطبيق واحد.',
-    ctaPrimary: 'تحميل APK — الإصدار 1.1.2',
+    ctaPrimary: 'تحميل APK — الإصدار 1.1.3',
     ctaSecondary: 'استعرض المزايا',
     facts: [
-      { k: 'الإصدار', v: '1.1.2' },
-      { k: 'الحجم', v: '‎15.8 MB تقريباً' },
+      { k: 'الإصدار', v: '1.1.3' },
+      { k: 'الحجم', v: '‎15.9 MB تقريباً' },
       { k: 'أندرويد', v: '7.0 فأحدث' },
       { k: 'المعمارية', v: 'arm64 لتشغيل الكود' },
       { k: 'السعر', v: 'مجاني، بلا حساب' },
@@ -257,7 +257,7 @@ const AR: SiteContent = {
     items: [
       {
         title: 'المحرر',
-        body: '`Monaco 0.45`، محرك `VS Code` نفسه، مع إكمال بعد النقطة واستيراد تلقائي واستعادة الملفات غير المحفوظة.',
+        body: '`Monaco 0.45`، محرك `VS Code` نفسه، مع إكمال بعد النقطة واستيراد تلقائي واستعادة الملفات غير المحفوظة، وتلوين نحوي موسّع لـ C/C++ وKotlin وTypeScript وGo وRust وPHP ولغات أخرى.',
       },
       {
         title: 'الطرفية',
@@ -293,7 +293,7 @@ const AR: SiteContent = {
       {
         name: 'التشغيل والمشكلات',
         meta: 'مخرجات المُصرِّف',
-        desc: 'مخرجات `javac` و`python3` و`node` و`clang++` محلَّلة إلى قائمة مشكلات. اضغط على خطأ لينتقل المؤشر إلى السطر الذي سبّبه.',
+        desc: 'مخرجات `javac` و`python3` و`node` و`clang++` و`php` محلَّلة إلى قائمة مشكلات. اضغط على خطأ لينتقل المؤشر إلى السطر الذي سبّبه.',
       },
       {
         name: 'الطرفية',
@@ -308,7 +308,7 @@ const AR: SiteContent = {
       {
         name: 'وكيل Larv',
         meta: 'وضعا Plan وBuild',
-        desc: 'وكيل برمجي يقرأ مشروعك ويعدّله ويشغّل الأوامر، ويُبقي الخطة مرئية، ويبثّ ردّه مباشرة، ويتذكّر كل مشروع بين الجلسات.',
+        desc: 'وكيل برمجي يقرأ مشروعك ويعدّله ويشغّل الأوامر، ويُبقي الخطة مرئية، ويبثّ ردّه مباشرة، ويتذكّر كل مشروع بين الجلسات. يكمل حتى تنتهي المهمة أو توقفه، ويسألك بخيارات جاهزة عند الحاجة، ويستقبل رسائلك في طابور، ويبدّل النماذج بأمر `/models`.',
       },
       {
         name: 'عميل API',
@@ -325,14 +325,15 @@ const AR: SiteContent = {
       title: 'سلاسل أدوات لينكس، بلا بيئات تشغيل مضمّنة',
       lead: 'قاعدة واحدة تحكم المشروع: لا تُضمَّن أي بيئة تشغيل لغة داخل الـ APK. كل لغة تعمل على سلسلة أدوات تُثبَّت داخل بادئة لينكس مدمجة.',
       flow: [
-        { k: 'ملف الـ APK', v: '‎15.8 MB تقريباً. المحرر والواجهة والتنسيق فقط — بلا مُصرِّفات أو مفسّرات.' },
+        { k: 'ملف الـ APK', v: '‎15.9 MB تقريباً. المحرر والواجهة والتنسيق فقط — بلا مُصرِّفات أو مفسّرات.' },
         { k: 'بادئة لينكس', v: 'تنزيل لمرة واحدة يثبّت Termux bootstrap وproot في مساحة التطبيق.' },
-        { k: 'سلسلة الأدوات', v: 'javac · python3 · node · clang++ · sqlite3 · psql — تُثبَّت من الكتالوج.' },
+        { k: 'سلسلة الأدوات', v: 'javac · python3 · node · clang++ · php · sqlite3 · psql — تُثبَّت من الكتالوج.' },
       ],
       points: [
         'Java تُصرَّف بـ `javac` وتعمل على **OpenJDK 17/21**؛ وتُتابَع البناءات التزايدية عبر `.larv-stamp`.',
         'الإدخال التفاعلي `stdin` يبقى مفتوحاً في كل اللغات — `Scanner` و`input()` و`readline` تعمل كما على الحاسوب.',
         'مدرك لنقطة الدخول: زر التشغيل يُفعَّل فقط للملفات التي فيها `main`. بناء المشاريع ينشئ `build.gradle` و`pom.xml` و`CMakeLists.txt` و`Makefile` و`package.json` و`Cargo.toml` و`go.mod`.',
+        'التشغيل التلقائي من `config.larvey`: يتعرّف على لغة المشروع وملف الدخول ويختار `auto` أو `script` أو `server`؛ مشاريع PHP تُشغّل الخادم المدمج `php -S` وتفتح المعاينة على `http://127.0.0.1:8000`، والبيئات الناقصة تُثبَّت عند الطلب مع تقدّم في شريط الحالة.',
       ],
       note: 'بعد الإعداد الأول، لا يحتاج التحرير والتشغيل إلى شبكة إطلاقاً.',
     },
@@ -346,6 +347,7 @@ const AR: SiteContent = {
         { k: 'اللمس', v: 'شريط رموز أولاً للهاتف: الأقواس والمسافات البادئة والمعاملات — بلا صراع مع لوحة المفاتيح.' },
         { k: 'الاستعادة', v: 'التبويبات وترتيبها والمؤشرات وحتى المخازن غير المحفوظة تنجو من إنهاء التطبيق.' },
         { k: 'المشكلات', v: 'أخطاء المُصرِّف في قائمة؛ اضغط على خطأ لتنتقل إلى سطره.' },
+        { k: 'التلوين النحوي', v: 'C/C++ · Kotlin · TypeScript · Go · Rust · PHP · Ruby · Lua · Perl · Dart · Swift · Scala · shell · YAML · SCSS/Less · أنواع SQL · XML/SVG · خصائص Java · Dockerfile.' },
       ],
     },
     tools: {
@@ -388,6 +390,10 @@ const AR: SiteContent = {
         'دفتر ذاكرة لكل مشروع و`.larvrules` يُحقنان في كل جلسة لاحقة.',
         'خوادم MCP عبر Streamable HTTP توسّع أدواته؛ والقراءة فقط مسموحة أثناء التخطيط.',
         'التشغيلات الطويلة تنجو من مغادرة التطبيق: خدمة أمامية تُبقيها حيّة وتُبلغ بالإنجاز عبر إشعار.',
+        'بلا حدّ للخطوات: يكمل الوكيل المهمة حتى تنتهي أو توقفه يدوياً، وتتجدّد مهلة الاتصال مع كل رد أو أداة أو إخراج جديد.',
+        'أداة `ask_user`: يطرح الوكيل سؤاله بخيارات جاهزة أو إجابة حرّة أو تخطٍّ، داخل نافذة واضحة أو كإشعار إن كانت المحادثة مغلقة.',
+        'رسائل متعددة أثناء العمل: تدخل الجديدة في طابور تلقائي يبدأ بعد المهمة الحالية، مع شريط للمنتظر وحذف أي رسالة، ويبقى الإدخال فعّالاً مع زر إيقاف التشغيل.',
+        'الأمر `/models`: قائمة نماذج المزوّد الحالي ببحث وتصفية، وتبديل مباشر يحدّث حجم نافذة السياق، مع حفظ مؤقت يعمل عند ضعف الاتصال.',
       ],
       providersLabel: 'المزوّدون المدعومون',
       providers: ['OpenAI', 'Groq', 'Anthropic', 'Gemini', 'Ollama', 'OpenRouter', 'مخصّص'],
@@ -435,7 +441,7 @@ const AR: SiteContent = {
       },
     ],
     specs: [
-      { k: 'حجم الـ APK', v: '‎15.8 MB تقريباً' },
+      { k: 'حجم الـ APK', v: '‎15.9 MB تقريباً' },
       { k: 'أدنى SDK', v: '24' },
       { k: 'SDK الهدف', v: '34' },
       { k: 'بيئات تشغيل مضمّنة', v: 'لا شيء' },
@@ -510,7 +516,7 @@ const AR: SiteContent = {
       },
       {
         q: 'ما حجم التنزيل؟',
-        a: 'الـ APK نحو 15.8 MB. تنزيل بيئة لينكس لمرة واحدة أكبر ويستغرق بضع دقائق على اتصال بطيء؛ ثم تُثبَّت اللغات والأدوات فردياً — فقط ما تحتاجه.',
+        a: 'الـ APK نحو 15.9 MB. تنزيل بيئة لينكس لمرة واحدة أكبر ويستغرق بضع دقائق على اتصال بطيء؛ ثم تُثبَّت اللغات والأدوات فردياً — فقط ما تحتاجه.',
       },
     ],
   },
@@ -520,15 +526,15 @@ const AR: SiteContent = {
     cta: 'تحميل APK — مجاناً',
     price: 'مجاني، بلا حساب',
     meta: [
-      { label: 'الإصدار', value: '1.1.2 (versionCode 4)' },
-      { label: 'الحجم', value: '‎15.8 MB تقريباً' },
+      { label: 'الإصدار', value: '1.1.3 (versionCode 7)' },
+      { label: 'الحجم', value: '‎15.9 MB تقريباً' },
       { label: 'أدنى أندرويد', value: '7.0 (API 24)' },
       { label: 'المعمارية', value: 'arm64 مطلوب لتشغيل الكود؛ الهواتف الأخرى تحصل على وضع المحرر فقط' },
       { label: 'السعر', value: 'مجاني — التبرعات اختيارية ولا تُطلب أبداً' },
     ],
     stepsTitle: 'خطوات التثبيت',
     steps: [
-      { title: 'نزّل ملف APK', p: 'نقرة واحدة؛ حجم الملف نحو 15.8 MB.' },
+      { title: 'نزّل ملف APK', p: 'نقرة واحدة؛ حجم الملف نحو 15.9 MB.' },
       {
         title: 'اسمح بهذا المصدر',
         p: 'يطلب أندرويد مرة واحدة السماح بالتثبيت من متصفحك أو مدير الملفات. هذا التحذير طبيعي لملفات APK المباشرة.',
@@ -624,11 +630,11 @@ const EN: SiteContent = {
   hero: {
     title: 'Write, compile and run code on your phone.',
     sub: 'Larv Code is a free Android IDE for students in Gaza who have a phone and no laptop: a Monaco editor, Linux toolchains via Termux and proot, a VT100 terminal, SQL workbench, API client and an AI coding agent — in one app.',
-    ctaPrimary: 'Download APK — version 1.1.2',
+    ctaPrimary: 'Download APK — version 1.1.3',
     ctaSecondary: 'Browse features',
     facts: [
-      { k: 'Version', v: '1.1.2' },
-      { k: 'Size', v: '≈15.8 MB' },
+      { k: 'Version', v: '1.1.3' },
+      { k: 'Size', v: '≈15.9 MB' },
       { k: 'Android', v: '7.0 or newer' },
       { k: 'Architecture', v: 'arm64 to run code' },
       { k: 'Price', v: 'Free, no account' },
@@ -642,7 +648,7 @@ const EN: SiteContent = {
     items: [
       {
         title: 'Editor',
-        body: '`Monaco 0.45`, the `VS Code` engine itself, with member completion after `.`, auto-import, and unsaved buffers restored.',
+        body: '`Monaco 0.45`, the `VS Code` engine itself, with member completion after `.`, auto-import, unsaved buffers restored, and expanded syntax highlighting for C/C++, Kotlin, TypeScript, Go, Rust, PHP and more.',
       },
       {
         title: 'Terminal',
@@ -678,7 +684,7 @@ const EN: SiteContent = {
       {
         name: 'Run & Problems',
         meta: 'Compiler output',
-        desc: '`javac`, `python3`, `node` and `clang++` output, parsed into a Problems list. Tap an error and the cursor lands on the line that caused it.',
+        desc: '`javac`, `python3`, `node`, `clang++` and `php` output, parsed into a Problems list. Tap an error and the cursor lands on the line that caused it.',
       },
       {
         name: 'Terminal',
@@ -693,7 +699,7 @@ const EN: SiteContent = {
       {
         name: 'Larv agent',
         meta: 'Plan & Build modes',
-        desc: 'A coding agent that reads and edits your project, runs commands, keeps a plan visible, streams its reply, and remembers per project between sessions.',
+        desc: 'A coding agent that reads and edits your project, runs commands, keeps a plan visible, streams its reply, and remembers per project between sessions. It works until the task is done or you stop it, asks you questions with ready options when needed, queues messages you send mid-run, and switches models with `/models`.',
       },
       {
         name: 'API client',
@@ -710,14 +716,15 @@ const EN: SiteContent = {
       title: 'Linux toolchains, no bundled runtimes',
       lead: 'One rule defines the project: no language runtime is bundled in the APK. Every language runs on a toolchain installed inside an embedded Linux prefix.',
       flow: [
-        { k: 'The APK', v: '≈15.8 MB. Editor, UI and orchestration only — no compilers, no interpreters.' },
+        { k: 'The APK', v: '≈15.9 MB. Editor, UI and orchestration only — no compilers, no interpreters.' },
         { k: 'The Linux prefix', v: 'A one-time download installs a Termux bootstrap and proot into app storage.' },
-        { k: 'The toolchain', v: 'javac · python3 · node · clang++ · sqlite3 · psql — installed from the catalog.' },
+        { k: 'The toolchain', v: 'javac · python3 · node · clang++ · php · sqlite3 · psql — installed from the catalog.' },
       ],
       points: [
         'Java compiles with `javac` and runs on **OpenJDK 17/21**; incremental builds are tracked with `.larv-stamp`.',
         'Interactive stdin stays open in every language — `Scanner`, `input()` and `readline` behave as on a desktop.',
         'Entry-point aware: Run enables only for files with a `main`. Project builds scaffold `build.gradle`, `pom.xml`, `CMakeLists.txt`, `Makefile`, `package.json`, `Cargo.toml`, `go.mod`.',
+        'Auto-run from `config.larvey`: detects the project language and entry file and selects `auto`, `script` or `server`; PHP projects start the built-in `php -S` server and open Preview at `http://127.0.0.1:8000`, and missing runtimes install on demand with progress in the status bar.',
       ],
       note: 'After the one-time setup, editing and running need no network at all.',
     },
@@ -731,6 +738,7 @@ const EN: SiteContent = {
         { k: 'Touch', v: 'Phone-first symbol bar for braces, tabs and operators — no fighting the keyboard.' },
         { k: 'Restore', v: 'Tabs, order, cursors and even unsaved buffers survive the app being killed.' },
         { k: 'Problems', v: 'Compiler errors listed; tap one to jump to the line.' },
+        { k: 'Syntax highlighting', v: 'C/C++ · Kotlin · TypeScript · Go · Rust · PHP · Ruby · Lua · Perl · Dart · Swift · Scala · shell · YAML · SCSS/Less · SQL types · XML/SVG · Java properties · Dockerfile.' },
       ],
     },
     tools: {
@@ -773,6 +781,10 @@ const EN: SiteContent = {
         'A per-project memory notebook and `.larvrules` are injected into every future session.',
         'MCP servers over Streamable HTTP extend its tools; read-only ones are allowed while planning.',
         'Long runs survive leaving the app: a foreground service keeps them alive and reports completion by notification.',
+        'No step limit: the agent keeps working until the task is finished or you stop it, and the connection timeout renews on every reply, tool call or new output.',
+        '`ask_user` tool: the agent asks with ready-made options, a free-text answer or Skip — in a clear in-app dialog, or as a notification when the chat is closed.',
+        'Multiple messages mid-run: new messages queue automatically and start after the current task, with a pending bar and per-message delete while the composer stays active with a Stop button.',
+        '`/models` command: a searchable list of the current provider’s models with instant switching that updates the context window, cached temporarily to work on weak connections.',
       ],
       providersLabel: 'Supported providers',
       providers: ['OpenAI', 'Groq', 'Anthropic', 'Gemini', 'Ollama', 'OpenRouter', 'Custom'],
@@ -820,7 +832,7 @@ const EN: SiteContent = {
       },
     ],
     specs: [
-      { k: 'APK size', v: '≈15.8 MB' },
+      { k: 'APK size', v: '≈15.9 MB' },
       { k: 'Min SDK', v: '24' },
       { k: 'Target SDK', v: '34' },
       { k: 'Bundled runtimes', v: 'None' },
@@ -895,7 +907,7 @@ const EN: SiteContent = {
       },
       {
         q: 'How big is the download?',
-        a: 'The APK is about 15.8 MB. The one-time Linux environment download is larger and takes a few minutes on slow connections; languages and tools are then installed individually — only what you need.',
+        a: 'The APK is about 15.9 MB. The one-time Linux environment download is larger and takes a few minutes on slow connections; languages and tools are then installed individually — only what you need.',
       },
     ],
   },
@@ -905,15 +917,15 @@ const EN: SiteContent = {
     cta: 'Download APK — free',
     price: 'Free, no account',
     meta: [
-      { label: 'Version', value: '1.1.2 (versionCode 4)' },
-      { label: 'Size', value: '≈15.8 MB' },
+      { label: 'Version', value: '1.1.3 (versionCode 7)' },
+      { label: 'Size', value: '≈15.9 MB' },
       { label: 'Min Android', value: '7.0 (API 24)' },
       { label: 'Architecture', value: 'arm64 required to run code; other phones get editor-only mode' },
       { label: 'Price', value: 'Free — optional donations are never required' },
     ],
     stepsTitle: 'Install steps',
     steps: [
-      { title: 'Download the APK', p: 'One tap; the file is about 15.8 MB.' },
+      { title: 'Download the APK', p: 'One tap; the file is about 15.9 MB.' },
       {
         title: 'Allow this source',
         p: 'Android asks once to allow installing from your browser or file manager. That warning is normal for direct APKs.',
