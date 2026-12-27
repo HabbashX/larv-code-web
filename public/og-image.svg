@@ -36,5 +36,5 @@
   <text x="340" y="270" font-family="system-ui, 'Segoe UI', sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="#F2F3F5">Larv Code</text>
   <text x="342" y="340" font-family="system-ui, 'Segoe UI', sans-serif" font-size="38" font-weight="500" fill="#56A8F5">A real IDE for the phone you already own.</text>
   <text x="342" y="420" font-family="system-ui, 'Segoe UI', sans-serif" font-size="28" fill="#9DA0A8">Real compilers · Terminal · SQL · API client · AI agent</text>
-  <text x="342" y="480" font-family="system-ui, 'Segoe UI', sans-serif" font-size="26" fill="#BCBEC4">Free · Android 7+ · arm64 · No account · No ads · No tracking</text>
+  <text x="342" y="480" font-family="system-ui, 'Segoe UI', sans-serif" font-size="26" fill="#BCBEC4">Free · Android 7+ · ARM 32/64-bit · No account · No ads · No tracking</text>
 </svg>

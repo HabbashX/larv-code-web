@@ -243,9 +243,9 @@ const AR: SiteContent = {
     ctaSecondary: 'استعرض المزايا',
     facts: [
       { k: 'الإصدار', v: '1.1.3' },
-      { k: 'الحجم', v: '‎15.9 MB تقريباً' },
+      { k: 'الحجم', v: '‎16.0 MB تقريباً' },
       { k: 'أندرويد', v: '7.0 فأحدث' },
-      { k: 'المعمارية', v: 'arm64 لتشغيل الكود' },
+      { k: 'المعمارية', v: 'ARM 32/64-بت لتشغيل الكود' },
       { k: 'السعر', v: 'مجاني، بلا حساب' },
     ],
     terminalTitle: 'Terminal',
@@ -325,7 +325,7 @@ const AR: SiteContent = {
       title: 'سلاسل أدوات لينكس، بلا بيئات تشغيل مضمّنة',
       lead: 'قاعدة واحدة تحكم المشروع: لا تُضمَّن أي بيئة تشغيل لغة داخل الـ APK. كل لغة تعمل على سلسلة أدوات تُثبَّت داخل بادئة لينكس مدمجة.',
       flow: [
-        { k: 'ملف الـ APK', v: '‎15.9 MB تقريباً. المحرر والواجهة والتنسيق فقط — بلا مُصرِّفات أو مفسّرات.' },
+        { k: 'ملف الـ APK', v: '‎16.0 MB تقريباً. المحرر والواجهة والتنسيق فقط — بلا مُصرِّفات أو مفسّرات.' },
         { k: 'بادئة لينكس', v: 'تنزيل لمرة واحدة يثبّت Termux bootstrap وproot في مساحة التطبيق.' },
         { k: 'سلسلة الأدوات', v: 'javac · python3 · node · clang++ · php · sqlite3 · psql — تُثبَّت من الكتالوج.' },
       ],
@@ -441,7 +441,7 @@ const AR: SiteContent = {
       },
     ],
     specs: [
-      { k: 'حجم الـ APK', v: '‎15.9 MB تقريباً' },
+      { k: 'حجم الـ APK', v: '‎16.0 MB تقريباً' },
       { k: 'أدنى SDK', v: '24' },
       { k: 'SDK الهدف', v: '34' },
       { k: 'بيئات تشغيل مضمّنة', v: 'لا شيء' },
@@ -483,7 +483,7 @@ const AR: SiteContent = {
       },
       {
         t: 'حدود معروفة',
-        b: 'arm64 مطلوب لتشغيل الكود؛ والإعداد الأول يحتاج إنترنت؛ والوكيل يحتاج مفتاح API خاصاً بك.',
+        b: 'هاتف ARM (32 أو 64 بت) مطلوب لتشغيل الكود؛ والإعداد الأول يحتاج إنترنت؛ والوكيل يحتاج مفتاح API خاصاً بك.',
       },
     ],
   },
@@ -492,7 +492,7 @@ const AR: SiteContent = {
     items: [
       {
         q: 'أي الهواتف يمكنها تشغيل الكود؟',
-        a: 'تشغيل الكود يحتاج هاتفاً **arm64** 64-بتاً: بيئة لينكس المدمجة (proot) تتطلب arm64. الهواتف الأقدم أو 32-بت يمكنها استخدام Larv Code كمحرر كامل — ملفات وإكمال وجلسات — لكن ليس التصريف أو التشغيل.',
+        a: 'تشغيل الكود يحتاج هاتفاً **ARM** (32 بت مثل armeabi-v7a أو 64 بت مثل arm64): بيئة لينكس المدمجة (proot) تعمل على النوعين. الهواتف ذات معالجات x86/x86_64 يمكنها استخدام Larv Code كمحرر كامل — ملفات وإكمال وجلسات — لكن ليس التصريف أو التشغيل.',
       },
       {
         q: 'هل يعمل دون إنترنت؟',
@@ -516,7 +516,7 @@ const AR: SiteContent = {
       },
       {
         q: 'ما حجم التنزيل؟',
-        a: 'الـ APK نحو 15.9 MB. تنزيل بيئة لينكس لمرة واحدة أكبر ويستغرق بضع دقائق على اتصال بطيء؛ ثم تُثبَّت اللغات والأدوات فردياً — فقط ما تحتاجه.',
+        a: 'الـ APK نحو 16.0 MB. تنزيل بيئة لينكس لمرة واحدة أكبر ويستغرق بضع دقائق على اتصال بطيء؛ ثم تُثبَّت اللغات والأدوات فردياً — فقط ما تحتاجه.',
       },
     ],
   },
@@ -526,15 +526,15 @@ const AR: SiteContent = {
     cta: 'تحميل APK — مجاناً',
     price: 'مجاني، بلا حساب',
     meta: [
-      { label: 'الإصدار', value: '1.1.3 (versionCode 7)' },
-      { label: 'الحجم', value: '‎15.9 MB تقريباً' },
+      { label: 'الإصدار', value: '1.1.3 (versionCode 9)' },
+      { label: 'الحجم', value: '‎16.0 MB تقريباً' },
       { label: 'أدنى أندرويد', value: '7.0 (API 24)' },
-      { label: 'المعمارية', value: 'arm64 مطلوب لتشغيل الكود؛ الهواتف الأخرى تحصل على وضع المحرر فقط' },
+      { label: 'المعمارية', value: 'ARM (32 أو 64 بت) مطلوب لتشغيل الكود؛ الهواتف الأخرى تحصل على وضع المحرر فقط' },
       { label: 'السعر', value: 'مجاني — التبرعات اختيارية ولا تُطلب أبداً' },
     ],
     stepsTitle: 'خطوات التثبيت',
     steps: [
-      { title: 'نزّل ملف APK', p: 'نقرة واحدة؛ حجم الملف نحو 15.9 MB.' },
+      { title: 'نزّل ملف APK', p: 'نقرة واحدة؛ حجم الملف نحو 16.0 MB.' },
       {
         title: 'اسمح بهذا المصدر',
         p: 'يطلب أندرويد مرة واحدة السماح بالتثبيت من متصفحك أو مدير الملفات. هذا التحذير طبيعي لملفات APK المباشرة.',
@@ -548,7 +548,7 @@ const AR: SiteContent = {
     rows: [
       {
         k: 'المتطلبات',
-        v: '`Android 7.0` فأحدث. تشغيل الأكواد يحتاج `arm64`، وهواتف `32-bit` تعمل كمحرر فقط.',
+        v: '`Android 7.0` فأحدث. تشغيل الأكواد يحتاج هاتف `ARM` (32 أو 64 بت)، أما هواتف `x86/x86_64` فتعمل كمحرر فقط.',
       },
       {
         k: 'الخصوصية',
@@ -634,9 +634,9 @@ const EN: SiteContent = {
     ctaSecondary: 'Browse features',
     facts: [
       { k: 'Version', v: '1.1.3' },
-      { k: 'Size', v: '≈15.9 MB' },
+      { k: 'Size', v: '≈16.0 MB' },
       { k: 'Android', v: '7.0 or newer' },
-      { k: 'Architecture', v: 'arm64 to run code' },
+      { k: 'Architecture', v: 'ARM 32/64-bit to run code' },
       { k: 'Price', v: 'Free, no account' },
     ],
     terminalTitle: 'Terminal',
@@ -716,7 +716,7 @@ const EN: SiteContent = {
       title: 'Linux toolchains, no bundled runtimes',
       lead: 'One rule defines the project: no language runtime is bundled in the APK. Every language runs on a toolchain installed inside an embedded Linux prefix.',
       flow: [
-        { k: 'The APK', v: '≈15.9 MB. Editor, UI and orchestration only — no compilers, no interpreters.' },
+        { k: 'The APK', v: '≈16.0 MB. Editor, UI and orchestration only — no compilers, no interpreters.' },
         { k: 'The Linux prefix', v: 'A one-time download installs a Termux bootstrap and proot into app storage.' },
         { k: 'The toolchain', v: 'javac · python3 · node · clang++ · php · sqlite3 · psql — installed from the catalog.' },
       ],
@@ -832,7 +832,7 @@ const EN: SiteContent = {
       },
     ],
     specs: [
-      { k: 'APK size', v: '≈15.9 MB' },
+      { k: 'APK size', v: '≈16.0 MB' },
       { k: 'Min SDK', v: '24' },
       { k: 'Target SDK', v: '34' },
       { k: 'Bundled runtimes', v: 'None' },
@@ -874,7 +874,7 @@ const EN: SiteContent = {
       },
       {
         t: 'Known limits',
-        b: 'arm64 is required to run code; first setup needs internet; the agent needs your own API key.',
+        b: 'An ARM phone (32-bit or 64-bit) is required to run code; first setup needs internet; the agent needs your own API key.',
       },
     ],
   },
@@ -883,7 +883,7 @@ const EN: SiteContent = {
     items: [
       {
         q: 'Which phones can run code?',
-        a: 'Code execution needs a 64-bit **arm64** phone: the embedded Linux runtime (proot) requires arm64. Older or 32-bit phones can still use Larv Code as a full editor — files, completion and sessions — but not compile or run.',
+        a: 'Code execution needs an **ARM** phone (32-bit such as armeabi-v7a, or 64-bit such as arm64): the embedded Linux runtime (proot) runs on both. Phones with x86/x86_64 processors can still use Larv Code as a full editor — files, completion and sessions — but not compile or run.',
       },
       {
         q: 'Does it work offline?',
@@ -907,7 +907,7 @@ const EN: SiteContent = {
       },
       {
         q: 'How big is the download?',
-        a: 'The APK is about 15.9 MB. The one-time Linux environment download is larger and takes a few minutes on slow connections; languages and tools are then installed individually — only what you need.',
+        a: 'The APK is about 16.0 MB. The one-time Linux environment download is larger and takes a few minutes on slow connections; languages and tools are then installed individually — only what you need.',
       },
     ],
   },
@@ -917,15 +917,15 @@ const EN: SiteContent = {
     cta: 'Download APK — free',
     price: 'Free, no account',
     meta: [
-      { label: 'Version', value: '1.1.3 (versionCode 7)' },
-      { label: 'Size', value: '≈15.9 MB' },
+      { label: 'Version', value: '1.1.3 (versionCode 9)' },
+      { label: 'Size', value: '≈16.0 MB' },
       { label: 'Min Android', value: '7.0 (API 24)' },
-      { label: 'Architecture', value: 'arm64 required to run code; other phones get editor-only mode' },
+      { label: 'Architecture', value: 'ARM (32-bit or 64-bit) required to run code; other phones get editor-only mode' },
       { label: 'Price', value: 'Free — optional donations are never required' },
     ],
     stepsTitle: 'Install steps',
     steps: [
-      { title: 'Download the APK', p: 'One tap; the file is about 15.9 MB.' },
+      { title: 'Download the APK', p: 'One tap; the file is about 16.0 MB.' },
       {
         title: 'Allow this source',
         p: 'Android asks once to allow installing from your browser or file manager. That warning is normal for direct APKs.',
@@ -939,7 +939,7 @@ const EN: SiteContent = {
     rows: [
       {
         k: 'Requirements',
-        v: '`Android 7.0` or newer. Running code needs `arm64`; `32-bit` phones work as an editor only.',
+        v: '`Android 7.0` or newer. Running code needs an `ARM` phone (32-bit or 64-bit); `x86/x86_64` phones work as an editor only.',
       },
       {
         k: 'Privacy',

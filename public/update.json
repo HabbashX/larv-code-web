@@ -1,10 +1,10 @@
 {
   "name": "Larv Code",
   "packageName": "com.larv.ide",
-  "versionCode": 7,
+  "versionCode": 9,
   "versionName": "1.1.3",
   "apkUrl": "https://github.com/HabbashX/larv-code-web/releases/download/v1.1.3/LarvCode-v1.1.3.apk",
-  "sha256": "186ea8f31347e08c8070b9b4bccbee0b7140e1e88ceb92bed1b10bdbd17d7f1e",
-  "sizeBytes": 16673868,
-  "notes": "- Agent: no step limit, ask_user questions with options/Skip, queued messages while running, /models switcher\n- Auto-run from config.larvey: detects language and entry file; PHP projects start the built-in PHP server and open Preview\n- Missing runtimes install on demand with progress in the status bar\n- Expanded Monaco syntax highlighting: C/C++, Kotlin, TypeScript, Go, Rust, PHP, Ruby, Lua, Dart, Swift, Scala and more\n- Fixed C/C++ run permission denied, language-server status crash, and file-tree icon crashes\n- Version 1.1.3 (versionCode 7); updates in place and keeps settings, files, keys and installed runtimes"
+  "sha256": "4d2d2410f4332655c7ff970971aeef15a771ceb41bc916a68604c2c7bb42c89b",
+  "sizeBytes": 16803381,
+  "notes": "- 32-bit ARM support: Larv Code now runs its Linux toolchains on 32-bit Android phones (such as Redmi 9A) as well as 64-bit ARM phones\n- One universal APK for both arm64 and armeabi-v7a devices; same signing key, updates in place and keeps projects, settings, keys and installed runtimes\n- Agent: no step limit, ask_user questions with options/Skip, queued messages while running, /models switcher\n- Auto-run from config.larvey: detects language and entry file; PHP projects start the built-in PHP server and open Preview\n- Missing runtimes install on demand with progress in the status bar\n- Expanded Monaco syntax highlighting: C/C++, Kotlin, TypeScript, Go, Rust, PHP, Ruby, Lua, Dart, Swift, Scala and more\n- Fixed C/C++ run permission denied, language-server status crash, and file-tree icon crashes"
 }
