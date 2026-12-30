@@ -19,13 +19,13 @@ export const RELEASES_REPO = 'HabbashX/larv-code-web'
 export const RELEASES_API = `https://api.github.com/repos/${RELEASES_REPO}/releases?per_page=100`
 
 export const RELEASE = {
-  version: '1.1.3',
-  versionCode: 9,
+  version: '1.1.4',
+  versionCode: 10,
   sizeMb: '16.03',
   minAndroid: '7.0 (API 24)',
-  apkUrl: 'https://github.com/HabbashX/larv-code-web/releases/download/v1.1.3/LarvCode-v1.1.3.apk',
-  /** SHA-256 of the published v1.1.3 (build 9) APK with 32-bit ARM support. */
-  apkSha256: '4d2d2410f4332655c7ff970971aeef15a771ceb41bc916a68604c2c7bb42c89b',
+  apkUrl: 'https://github.com/HabbashX/larv-code-web/releases/download/v1.1.4/LarvCode-v1.1.4.apk',
+  /** SHA-256 of the published v1.1.4 (build 10) universal ARM APK. */
+  apkSha256: '96c3fe8ef457eeafd687fbe6ab509f746cef901a8064bbd562efb16f36081692',
 }
 
 /** True once a real APK URL has been configured (guards placeholder links). */
