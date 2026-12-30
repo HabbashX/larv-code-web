@@ -697,7 +697,7 @@ const EN: SiteContent = {
         desc: 'Run `.sql` files, browse schemas and read result tables. Microsoft’s `mssql-jdbc` driver ships inside the app; passwords live in a project-local pgpass.',
       },
       {
-        name: 'Larv agent',
+        name: 'Larv Agent',
         meta: 'Plan & Build modes',
         desc: 'A coding agent that reads and edits your project, runs commands, keeps a plan visible, streams its reply, and remembers per project between sessions. It works until the task is done or you stop it, asks you questions with ready options when needed, queues messages you send mid-run, and switches models with `/models`.',
       },

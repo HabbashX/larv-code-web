@@ -1,14 +1,15 @@
 import { fileURLToPath, URL } from 'node:url'
 
+import tailwindcss from '@tailwindcss/vite'
+import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
 
 // Multi-page static build (home + /privacy/ + /terms/) so the site works on
 // GitHub Pages with clean URLs and no router. `base: './'` keeps asset paths
 // relative, so the same dist/ works at the domain root or under /<repo>/.
 export default defineConfig({
   base: './',
-  plugins: [vue()],
+  plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
