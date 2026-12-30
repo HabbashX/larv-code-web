@@ -51,7 +51,7 @@ export function PerformanceSection({ root = '' }: { root?: string }) {
               </h3>
             </div>
             <span className="font-mono text-[10px] font-medium tracking-[0.1em] text-white/40">
-              ANDROID 7.0+ · ARM64 TO RUN CODE
+              ANDROID 7.0+ · ARM 32/64-BIT TO RUN CODE
             </span>
           </Reveal>
 

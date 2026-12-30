@@ -274,7 +274,7 @@ function HeroDevice({ mode }: { mode: PreviewMode }) {
       {/* Small editorial detail */}
       <div className="absolute bottom-[1%] start-[8%] z-20 hidden items-center gap-2 font-mono text-[10px] font-medium tracking-[0.14em] text-white/45 sm:flex">
         <span className="inline-block size-1.5 rounded-full bg-[#10a99a]" />
-        ANDROID · ARM64 · V{RELEASE.version}
+        ANDROID · ARM 32/64 · V{RELEASE.version}
       </div>
     </div>
   )

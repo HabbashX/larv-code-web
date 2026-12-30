@@ -15,6 +15,7 @@ import { BrandLogo } from '@/components/BrandLogo'
 import { PixelCluster } from '@/components/home/Mosaic'
 import { Reveal } from '@/components/Reveal'
 import { RichText } from '@/components/RichText'
+import { RELEASE } from '@/config/site'
 import { useI18n } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
 
@@ -54,7 +55,7 @@ export function BuiltBento() {
                   {x.bento.runtimeBadge}
                 </span>
                 <span className="font-mono text-[10.5px] font-medium tracking-[0.08em] text-white/40">
-                  APK · ≈15.9 MB · V1.1.3
+                  APK · ≈16.0 MB · V{RELEASE.version}
                 </span>
               </div>
 
@@ -108,7 +109,7 @@ export function BuiltBento() {
                       <BrandLogo size={32} />
                       <div className="leading-tight">
                         <p className="text-[13px] font-semibold">Larv Code</p>
-                        <p className="mt-0.5 font-mono text-[10px] text-white/55">APK · v1.1.3</p>
+                        <p className="mt-0.5 font-mono text-[10px] text-white/55">APK · v{RELEASE.version}</p>
                       </div>
                     </div>
                     <div className="flex flex-wrap gap-1.5">

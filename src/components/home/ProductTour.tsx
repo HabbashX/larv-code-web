@@ -409,7 +409,7 @@ export function ProductTour() {
                   <Play size={9} fill="currentColor" aria-hidden="true" /> Run
                 </button>
                 <span className="hidden rounded-[4px] bg-white/[0.06] px-2 py-1 text-[9px] text-white/45 sm:inline">
-                  arm64 · on-device
+                  ARM · on-device
                 </span>
               </div>
 
@@ -513,7 +513,7 @@ export function ProductTour() {
                       })}
                       <span className="ms-auto hidden font-mono text-[8.5px] text-white/30 sm:inline">
                         {activeBottom === 'terminal'
-                          ? 'StudentPortal · arm64'
+                          ? 'StudentPortal · ARM'
                           : activeBottom === 'sql'
                             ? 'SQLite · sample data'
                             : '0 errors · 0 warnings'}

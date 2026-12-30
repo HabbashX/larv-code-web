@@ -60,7 +60,7 @@ function AgentWindow() {
           <div className="flex flex-wrap items-center gap-2 text-[10.5px] text-white/40">
             <span>Plan approved</span>
             <span className="size-1 rounded-full bg-white/25" aria-hidden="true" />
-            <span>arm64 device</span>
+            <span>ARM device</span>
             <span className="ms-auto inline-flex items-center gap-1 rounded-full border border-white/10 px-2.5 py-1 font-mono text-[10px] text-white/60">
               <SlidersHorizontal size={10} aria-hidden="true" /> /models
             </span>

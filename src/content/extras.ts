@@ -72,7 +72,7 @@ const EN: Extras = {
     { label: 'FAQ', href: '#faq' },
   ],
   banner: {
-    text: 'Larv Code 1.1.3 is out: no step limit, ask_user, queued messages and /models.',
+    text: 'Larv Code 1.1.4 is out: reliable file imports, per-file cursor and scroll restore, and safer storage.',
     link: 'See what’s new',
     close: 'Dismiss announcement',
   },
@@ -189,7 +189,7 @@ const AR: Extras = {
     { label: 'الأسئلة', href: '#faq' },
   ],
   banner: {
-    text: 'صدر Larv Code 1.1.3: بلا حدّ للخطوات، وأداة ask_user، وطابور رسائل، والأمر /models.',
+    text: 'صدر Larv Code 1.1.4: استيراد ملفات موثوق، وحفظ مؤشر التمرير لكل ملف، وتخزين أكثر أماناً.',
     link: 'اكتشف الجديد',
     close: 'إغلاق الإعلان',
   },
